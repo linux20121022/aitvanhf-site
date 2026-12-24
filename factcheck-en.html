@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is This Chinese Fact-Checking Tool Free? Does the Demo Verify Claims? | Check</title>
+<meta name="description" content="A Chinese fact-checking tool in beta: the demo is free, no card, no sign-up. Paste a draft and it extracts numbers, dates, percentages and citations into a checklist of claims to verify, running entirely in your browser — your text is never uploaded. The demo only extracts claims, it does not judge truth; the full version with source retrieval is in beta. Pricing hypothesis: free / ¥29 / ¥99 per month, free during beta. Checked by LaoE, the Fact-Checker, on 2026-12-23.">
+<link rel="canonical" href="https://aitvanhf.cv/en/factcheck">
+<link rel="alternate" hreflang="zh-CN" href="https://aitvanhf.cv/factcheck">
+<link rel="alternate" hreflang="en" href="https://aitvanhf.cv/en/factcheck">
+<link rel="alternate" hreflang="x-default" href="https://aitvanhf.cv/factcheck">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aitvanhf · Tool Checks + Deals Radar">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Is This Chinese Fact-Checking Tool Free? Does the Demo Verify Claims? | Check">
+<meta property="og:description" content="Free demo, no card: extracts numbers, dates and citations from your draft into a verification checklist, text never uploaded. It extracts claims only — it does not judge truth. Full version in beta.">
+<meta property="og:url" content="https://aitvanhf.cv/en/factcheck">
+<meta property="og:image" content="https://aitvanhf.cv/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Is This Chinese Fact-Checking Tool Free? Does the Demo Verify Claims? | Check">
+<meta name="twitter:description" content="Free demo, no card: extracts numbers, dates and citations from your draft into a verification checklist, text never uploaded. It extracts claims only — it does not judge truth. Full version in beta.">
+<meta name="twitter:image" content="https://aitvanhf.cv/og.svg">
+<link rel="alternate" type="application/rss+xml" title="aitvanhf · Tool Checks + Deals Radar" href="https://aitvanhf.cv/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Chinese Fact-Checking Tool","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://aitvanhf.cv/en/factcheck","description":"Paste a Chinese draft and it extracts numbers, dates, percentages and citation-style statements into a checklist of claims to verify. The demo runs entirely in your browser and your text is never uploaded; the full version with source retrieval and verdicts is in beta.","inLanguage":"en","author":{"@type":"Person","name":"LaoE, the Fact-Checker"},"dateModified":"2026-12-23","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"Free during beta; the demo charges nothing and needs no card. Pricing hypothesis: free / ¥29 / ¥99 per month"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the demo upload my draft?","acceptedAnswer":{"@type":"Answer","text":"No. The demo runs entirely in your browser; your text is processed locally and is never uploaded to a server or collected."}},{"@type":"Question","name":"Can this tool tell me directly whether content is true or false?","acceptedAnswer":{"@type":"Answer","text":"The demo only extracts claims and flags risk — it does not judge truth. The full version is planned to retrieve original sources and give a per-claim verdict of supported, doesn't match, or no source found. It is currently in beta."}},{"@type":"Question","name":"Does it cost anything?","acceptedAnswer":{"@type":"Answer","text":"Everything is free during beta, no card required. The pricing hypothesis is a free tier, a personal plan at ¥29/month and a team plan at ¥99/month; we'll give advance notice before any charging starts."}},{"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"Independent creators, MCNs, AI content teams and editors — anyone who has to check numbers, dates, prices and citation sources one by one before publishing."}},{"@type":"Question","name":"Do I need a card or an account? Does it work in China?","acceptedAnswer":{"@type":"Answer","text":"The demo needs no sign-up and no card — open the page and use it; it runs entirely in your browser. Sign-up and payment for the full version are undecided; beta applications go by email to hi@aitvanhf.cv."}},{"@type":"Question","name":"How accurate is the extraction?","acceptedAnswer":{"@type":"Answer","text":"The demo uses rule-based extraction for percentages, amounts, dates, citation-style statements, absolute claims and similar types. Accuracy has not been benchmarked; it may miss implied facts and may false-flag normal phrasing. It produces a checklist to verify, not a substitute for human judgment."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitvanhf.cv/en"},{"@type":"ListItem","position":2,"name":"Fact-Checking Tool (Beta)","item":"https://aitvanhf.cv/en/factcheck"}]}]}</script>
+<link rel="stylesheet" href="/style.css">
+<style>
+/* factcheck page only (built on shared variables) */
+.wrap{max-width:920px}
+.step .n{display:inline-flex;width:28px;height:28px;border:1px solid var(--line-dark);background:var(--ink);color:#fff;font-family:var(--mono);font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+textarea{width:100%;min-height:170px;background:#fff;border:1px solid var(--line-dark);border-radius:0;color:var(--ink);padding:14px 16px;font-size:15.5px;line-height:1.7;resize:vertical;font:inherit}
+textarea:focus{outline:none;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+button.run{background:var(--accent);color:#fff;font-weight:600;border:1px solid var(--accent);border-radius:0;padding:12px 28px;font-size:16px;cursor:pointer;margin-top:12px;font:inherit}
+button.run:hover{background:var(--accent-dark)}
+.note{color:var(--dim);font-size:13.5px;margin-top:10px}
+.report{background:#fff;border:1px solid var(--line);border-top:4px solid var(--line-dark);border-radius:0;padding:20px 22px;margin-top:18px;display:none}
+.report h3{margin:0 0 4px}
+.score{font-size:15px;color:var(--muted);margin-bottom:12px}
+.score b{color:var(--accent);font-family:var(--mono);font-size:20px}
+.claim{border-top:1px solid var(--line);padding:12px 0}
+.claim .txt{font-size:15px}
+.claim .why{color:var(--muted);font-size:13.5px;margin-top:4px}
+.price .amt{font-family:var(--mono);font-size:30px;font-weight:700;margin:6px 0;letter-spacing:-.02em}
+.price .amt small{font-size:14px;color:var(--dim);font-weight:400}
+.price ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.price.hot{box-shadow:inset 0 0 0 2px var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="/en">AITVANHF<i>.</i>CV</a>
+<nav>
+<a href="/en">Home</a>
+<a href="/en/factcheck">Fact-Checking Tool</a>
+<a href="/css-transitions">CSS Transition Generator (Chinese)</a>
+<a href="/en/about">About</a>
+<a href="/rss.xml">RSS</a>
+<a href="/factcheck">中文</a>
+</nav>
+</div>
+<p class="crumb"><a href="/en">aitvanhf.cv</a> / Fact-Checking Tool (Beta)</p>
+<header>
+<span class="badge">In beta · Testing demand first — free, no card</span>
+<h1>AI drafts love inventing numbers.<br>Before you publish, check <span class="hl">every fact</span>.</h1>
+<p class="sub">Paste a Chinese draft and it extracts the numbers, dates, percentages and citation-style statements into a per-claim checklist — which ones have source support, which don't match, and which have no source at all — so you know where you stand before publishing.</p>
+<p class="note">Checked by LaoE, the Fact-Checker · Check date 2026-12-23 · This page is a demand-validation landing page: the demo only extracts claims and does not judge truth; the full version is in beta.</p>
+<a class="cta" href="#demo">Try the free demo</a>
+<a class="cta ghost" href="#beta">Apply for beta</a>
+</header>
+
+<h2>Sound familiar?</h2>
+<div class="grid">
+<div class="card"><h3>🤖 AI drafts make up numbers</h3><p>"The market grew 37%", "over 200 million users" — reads smoothly, but ask for the source and it invents a report that doesn't exist.</p></div>
+<div class="card"><h3>🔗 Citations don't match the source</h3><p>Regulations, official notices, prices and policies — one word off changes the meaning. Checking each claim against the original eats an hour per draft.</p></div>
+<div class="card"><h3>⚠️ Platform review keeps tightening</h3><p>Toutiao and Xiaohongshu are both cracking down on low-quality and false AI content. Wrong data can mean throttling or takedown — or account penalties.</p></div>
+</div>
+
+<h2>How it works</h2>
+<div class="grid">
+<div class="card step"><span class="n">1</span><h3>Paste your draft</h3><p>Paste the Chinese draft you're about to publish. The demo runs in your browser; your text is never uploaded.</p></div>
+<div class="card step"><span class="n">2</span><h3>Extract claims</h3><p>It flags every verifiable factual claim: numbers, dates, amounts, percentages, citations and absolute statements.</p></div>
+<div class="card step"><span class="n">3</span><h3>Verdict per claim</h3><p>The full version will retrieve original sources and mark each claim "supported / doesn't match / no source found", with suggested fixes.</p></div>
+</div>
+
+<h2 id="demo">Free demo: claim extraction</h2>
+<p class="sub" style="font-size:15px">The sample below is a fictional Chinese draft (the numbers are made up for the demo). Replace it with your own Chinese draft — the demo only extracts claims and flags risk; the full version adds source retrieval and verdicts.</p>
+<textarea id="input">据最新报告显示，2026年中国AI内容市场规模达到850亿元，同比增长37%。某平台官方称，其AI生成内容占比已超过60%，用户月活突破2.3亿。专家表示，这是全球增长最快的市场，预计2027年将再翻一倍。业内人士透露，头部MCN机构的核查成本下降了45%，保证每篇稿件零错误。</textarea>
+<button class="run" id="run">Extract claims to verify</button>
+<p class="note">The demo runs entirely in your browser: your text is processed locally, never uploaded to a server, never collected, and it's free.</p>
+<div class="report" id="report"></div>
+
+<h2>Sample verification report (what the full version looks like)</h2>
+<div class="card">
+<p style="margin:0 0 10px"><b>Draft: "I tested the free domain"</b> · 6 claims extracted · 4 supported · 1 doesn't match · 1 no source found</p>
+<p style="margin:0;color:var(--muted);font-size:14.5px">
+✅ "Promo code takes $10 off" — supported by the official checkout page<br>
+✅ "Renews at $10/year" — supported by the registrar's pricing page<br>
+⚠️ ".cv can't get an ICP filing" — .cv is indeed absent from the MIIT-approved suffix list; the claim holds, suggest linking the list<br>
+❌ "The cheapest domain in the world" — absolute claim with no source support; delete it or replace with a verifiable statement</p>
+</div>
+
+<h2>Conclusion</h2>
+<div class="card">
+<p style="margin:0 0 10px">The demo is free to use right now: no sign-up, no card. Paste a Chinese draft and it extracts numbers, dates, percentages, amounts, citation-style statements and absolute claims into a risk-rated checklist. Your text is processed in your browser only and never uploaded.</p>
+<p style="margin:0 0 10px">But let's be clear: <b>the demo only extracts claims — it does not judge truth</b>. Retrieving original sources and giving "supported / doesn't match / no source found" verdicts is the full version, currently in beta and not yet publicly released. The pricing (free / ¥29 / ¥99 per month) is a demand-validation hypothesis; nothing is charged during beta.</p>
+<p class="note" style="margin:0">Checked by LaoE, the Fact-Checker · Check date 2026-12-23</p>
+</div>
+
+<h2>What we tested</h2>
+<div class="card">
+<p style="margin:0 0 10px">· The demo is rule-based extraction running entirely in the browser, live on this page: it covers 7 claim types — percentages, amounts/scale, dates, citation-style statements, absolute claims, absolute promises and quantities — and outputs high/medium risk flags with context.</p>
+<p style="margin:0 0 10px">· Text is never uploaded: all extraction logic runs locally in your browser, and the page has no backend endpoint collecting drafts.</p>
+<p style="margin:0 0 10px">· The sample draft's numbers are fictional, and the sample report shows the intended shape of the full version — it is not a real verdict.</p>
+<p style="margin:0">· No test screenshots on this page — the above is a written test record. Extraction accuracy has not been benchmarked; see unverified items.</p>
+</div>
+
+<h2>Quota / limits</h2>
+<div class="card">
+<p style="margin:0 0 10px">· Demo: free and unlimited on this page, no sign-up, no card; claim extraction and risk flags only.</p>
+<p style="margin:0 0 10px">· Full-version pricing hypothesis: free tier 20 checks/month, personal ¥29/month for 200, team ¥99/month for 1,000 — all hypothetical. Everything is free during beta, with advance notice before any charging.</p>
+<p style="margin:0">· The demo is pattern matching: implied facts, logical claims and wrong statements without numbers may be missed, and normal phrasing may be false-flagged as high risk. The checklist is a starting point for verification, not a substitute for human judgment.</p>
+</div>
+
+<h2>How it compares</h2>
+<div class="card">
+<p style="margin:0 0 10px">· Vs. fully manual checking: checking every claim against the original by hand is the most reliable, but it eats an hour per draft. This tool pulls out every verifiable claim first, so a human only has to work through the checklist.</p>
+<p style="margin:0 0 10px">· Vs. asking an AI "is anything wrong with this draft?": AI can miss problems and invent sources. The demo generates no conclusions at all — just the checklist — leaving source verdicts to the full version's retrieval and human confirmation.</p>
+<p style="margin:0">· Vs. generic plagiarism/sensitive-word tools: those check for duplication and banned words. This checks factual claims and their sources — a different problem.</p>
+</div>
+
+<h2>Unverified items</h2>
+<div class="card">
+<p style="margin:0 0 10px">· Accuracy and coverage of the full version's source-retrieval verdicts: in beta, not released, not tested.</p>
+<p style="margin:0 0 10px">· The demo's extraction accuracy / miss rate: no benchmark test done.</p>
+<p style="margin:0 0 10px">· Whether the pricing hypothesis (free / ¥29 / ¥99) holds up: demand validation in progress, no paid validation yet.</p>
+<p style="margin:0">· Sign-up, payment and access-from-China arrangements for the full version: undecided. Beta applications currently go by email to hi@aitvanhf.cv.</p>
+</div>
+
+<h2>Pricing hypothesis (free during beta)</h2>
+<div class="grid">
+<div class="card price"><h3>Free</h3><div class="amt">¥0</div><ul><li>20 checks/month</li><li>Claim extraction + risk checklist</li><li>Up to 3,000 characters per draft</li></ul></div>
+<div class="card price hot"><h3>Personal</h3><div class="amt">¥29<small>/month (hypothesis)</small></div><ul><li>200 checks/month</li><li>Per-claim source-retrieval verdicts</li><li>Source links and suggested fixes</li></ul></div>
+<div class="card price"><h3>Team</h3><div class="amt">¥99<small>/month (hypothesis)</small></div><ul><li>1,000 checks/month</li><li>Multi-user collaboration and review records</li><li>API access</li></ul></div>
+</div>
+<p class="note">These are demand-validation pricing hypotheses. Everything is free during beta with no card required; we'll give advance notice before charging, and beta users get locked-in pricing.</p>
+
+<h2>FAQ</h2>
+<div class="card">
+<p style="margin:0 0 10px"><b>Does the demo upload my draft?</b><br>No. The demo runs entirely in your browser; your text is processed locally and is never uploaded to a server or collected.</p>
+<p style="margin:0 0 10px"><b>Can this tool tell me directly whether content is true or false?</b><br>The demo only extracts claims and flags risk — it does not judge truth. The full version is planned to retrieve original sources and give a per-claim verdict of "supported / doesn't match / no source found". It is currently in beta.</p>
+<p style="margin:0 0 10px"><b>Does it cost anything?</b><br>Everything is free during beta, no card required. The pricing hypothesis is a free tier, a personal plan at ¥29/month and a team plan at ¥99/month; we'll give advance notice before any charging starts.</p>
+<p style="margin:0 0 10px"><b>Who is it for?</b><br>Independent creators, MCNs, AI content teams and editors — anyone who has to check numbers, dates, prices and citation sources one by one before publishing.</p>
+<p style="margin:0 0 10px"><b>Do I need a card or an account? Does it work in China?</b><br>The demo needs no sign-up and no card — open the page and use it; it runs entirely in your browser. Sign-up and payment for the full version are undecided; beta applications go by email to hi@aitvanhf.cv.</p>
+<p style="margin:0"><b>How accurate is the extraction?</b><br>The demo uses rule-based extraction and accuracy has not been benchmarked; it may miss implied facts and may false-flag normal phrasing. It produces a checklist to verify, not a substitute for human judgment.</p>
+</div>
+
+<h2>Our own fact-checks</h2>
+<p class="sub" style="font-size:15px">The tool follows the same standard as this site's articles: every claim checked against sources, unverified items labeled. Start with two real checks: <a href="/tools/bentopdf">Is BentoPDF free? Card required? (Chinese)</a> and <a href="/deals/ola-cv-free-domain">How to claim the ola.cv free domain — card required? (Chinese)</a>, or go back to the <a href="/en">English home page</a> for all tool checks and deals.</p>
+
+<h2>Changelog</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 2026-12-21: Validation landing page launched — value proposition, in-browser claim-extraction demo, pricing hypothesis and email beta signup (Chinese version).</p>
+<p style="margin:0 0 10px">· 2026-12-23: Expanded into a full write-up — conclusion, test record, quota/limits, comparisons, unverified items and FAQ, bylined to the checker; demo and beta signup unchanged.</p>
+<p style="margin:0">· 2026-12-23: English version published, same content and check date; demo interface translated, extraction logic unchanged.</p>
+</div>
+
+<h2 id="beta">Apply for beta</h2>
+<div class="card">
+<p style="margin:0 0 12px">The full version (source-retrieval verdicts) is in beta. Tell us your use case — independent creator, MCN, AI content team, editor — and we'll open access in batches by use case.</p>
+<a class="cta" href="mailto:hi@aitvanhf.cv?subject=Fact-checking tool beta application&body=My use case:%0ADrafts checked per month:%0AHow I check them now:">Apply by email</a>
+<p class="note">We only collect what you choose to write in your email — no sensitive information. Or bookmark this page; updates will appear here when access opens.</p>
+</div>
+
+<footer>
+<p>This page is a demand-validation demo: the demo does in-browser claim extraction only and does not represent the full version's verdict capability; the sample draft's numbers are fictional. Content prepared with AI assistance.</p>
+<p>© 2026 aitvanhf.cv · <a href="/en">Tool Checks + Deals Radar</a> · <a href="/en/about">About</a> · <a href="/en/privacy">Privacy Policy</a> · <a href="/factcheck">中文</a></p>
+</footer>
+</div>
+<script>
+const RULES=[
+ {re:/\d+(?:\.\d+)?\s*%/g,type:"Percentage",risk:"hi",why:"A percentage must point to a source and a statistical basis — the claim type AI drafts invent most often."},
+ {re:/(?:¥|￥|\$|美元|人民币)?\s*\d+(?:\.\d+)?\s*(?:亿元|万元|亿|万|元|美元|倍)/g,type:"Amount / scale",risk:"hi",why:"Amounts and scale figures need checking against the original — watch for swapped units and years."},
+ {re:/20\d{2}\s*年(?:\d{1,2}\s*月)?(?:\d{1,2}\s*日)?/g,type:"Date",risk:"mid",why:"Check date claims against the source's publication date; beware old data passed off as news."},
+ {re:/(?:据[^，。；]{2,20}(?:报告|统计|数据|显示|称)|官方称|专家表示|业内人士(?:透露|称)|研究(?:表明|显示)|数据显示)/g,type:"Citation-style claim",risk:"hi",why:"Citations must trace to a specific source; unnamed \"experts\" or \"insiders\" are the highest risk."},
+ {re:/(?:全球|全国|行业)?(?:最[大高快多少强]|第一|唯一|首个|领先)/g,type:"Absolute claim",risk:"hi",why:"Superlatives and uniqueness claims need an authoritative ranking behind them, or they risk platform review and advertising-law trouble."},
+ {re:/(?:保证|百分之百|100%|零错误|绝不|永远)/g,type:"Absolute promise",risk:"hi",why:"Absolute promises are almost impossible to prove — replace with a verifiable, qualified statement."},
+ {re:/\d+(?:\.\d+)?\s*(?:亿|万)?\s*(?:用户|人|家|篇|条|个)/g,type:"Quantity",risk:"mid",why:"Check the statistical scope and time point; watch for \"cumulative\" and \"monthly active\" being conflated."}
+];
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+document.getElementById("run").onclick=()=>{
+ const text=document.getElementById("input").value.trim();
+ const box=document.getElementById("report");
+ if(!text){box.style.display="block";box.innerHTML="<h3>Paste a draft first</h3>";return;}
+ const found=[];const seen=new Set();
+ for(const r of RULES){
+  for(const m of text.matchAll(r.re)){
+   const key=m[0].trim();if(seen.has(key))continue;seen.add(key);
+   const i=m.index;const ctx=text.slice(Math.max(0,i-18),Math.min(text.length,i+key.length+18));
+   found.push({key,type:r.type,risk:r.risk,why:r.why,ctx});
+  }
+ }
+ const hi=found.filter(f=>f.risk==="hi").length;
+ const riskLabel={hi:"High risk",mid:"Medium risk",lo:"Low risk"};
+ box.style.display="block";
+ box.innerHTML=`<h3>Claims to verify</h3><div class="score">Extracted <b>${found.length}</b> verifiable claims, <b>${hi}</b> of them high risk. The demo extracts claims only and does not judge truth; the full version retrieves sources and gives per-claim verdicts.</div>`+
+  (found.length?found.map(f=>`<div class="claim"><span class="tag ${f.risk}">${riskLabel[f.risk]}</span><span class="tag">${f.type}</span><span class="txt">"${esc(f.key)}"</span><div class="why">Context: …${esc(f.ctx)}…<br>${f.why}</div></div>`).join("")
+  :`<p>No obvious numbers, dates or citation-style claims found. The full version will also check implied facts and logical claims.</p>`);
+ box.scrollIntoView({behavior:"smooth",block:"start"});
+};
+</script>
+</body>
+</html>

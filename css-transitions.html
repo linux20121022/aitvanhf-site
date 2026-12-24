@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS 过渡生成器免费吗？要登录吗？代码能直接用吗？｜24 种效果一键复制</title>
+<meta name="description" content="免费在线 CSS 过渡动画生成器：入场、悬停、展开切换、列表加载、交互反馈共 24 种常用效果，真实组件实时预览，可搜索筛选，调节时长、缓动与延迟，一键复制 CSS。纯前端运行，免登录，代码可商用。核查人：核查员老E，核查日期 2026-12-23。">
+<link rel="canonical" href="https://aitvanhf.cv/css-transitions">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aitvanhf · 工具核查 + 羊毛雷达">
+<meta property="og:title" content="CSS 过渡生成器免费吗？要登录吗？代码能直接用吗？｜24 种效果一键复制">
+<meta property="og:description" content="24 种常用 CSS 过渡效果，真实组件预览，搜索筛选，调节时长/缓动/延迟，一键复制。纯前端，免登录。">
+<meta property="og:url" content="https://aitvanhf.cv/css-transitions">
+<meta property="og:image" content="https://aitvanhf.cv/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CSS 过渡生成器免费吗？要登录吗？代码能直接用吗？｜24 种效果一键复制">
+<meta name="twitter:description" content="24 种常用 CSS 过渡效果，真实组件预览，调节时长/缓动/延迟，一键复制。纯前端，免登录。">
+<meta name="twitter:image" content="https://aitvanhf.cv/og.svg">
+<link rel="alternate" type="application/rss+xml" title="aitvanhf · 工具核查 + 羊毛雷达" href="https://aitvanhf.cv/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"CSS 过渡动画生成器","applicationCategory":"DeveloperApplication","operatingSystem":"Web","url":"https://aitvanhf.cv/css-transitions","description":"在线生成 24 种常用 CSS 过渡动画代码：入场、悬停、展开切换、列表加载与交互反馈，真实组件实时预览，可搜索筛选并调节时长、缓动与延迟，一键复制。纯前端运行，免登录。","inLanguage":"zh-CN","author":{"@type":"Person","name":"核查员老E"},"dateModified":"2026-12-23","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"免费使用，不绑卡"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"生成的 CSS 代码可以商用吗？","acceptedAnswer":{"@type":"Answer","text":"可以。本页所有效果均为通用 CSS 技巧的原创实现，生成的代码可自由用于个人与商业项目，无需署名。"}},{"@type":"Question","name":"需要登录或付费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。工具纯前端运行，你选的效果和参数不上传；页面只加载 Cloudflare Web Analytics 统计脚本（无 Cookie，见隐私政策），打开页面即可使用。"}},{"@type":"Question","name":"cubic-bezier 自定义缓动怎么填？","acceptedAnswer":{"@type":"Answer","text":"在缓动选项里选「自定义」，填入四个数字（中间两个可超出 0 到 1 做回弹），预览实时更新，复制的代码带完整 cubic-bezier 函数。"}},{"@type":"Question","name":"为什么预览和我项目里效果不一样？","acceptedAnswer":{"@type":"Answer","text":"常见原因是元素已有 transform 或 transition 被覆盖，或触发方式不同（悬停与加类名）。生成代码注明了触发方式，按注释给元素加对应类名即可。"}},{"@type":"Question","name":"生成的代码能直接贴进项目用吗？","acceptedAnswer":{"@type":"Answer","text":"悬停类和骨架屏贴上即可用；加类名类（如弹窗、抽屉、下拉菜单）生成的是 CSS 部分，还需要你在 JS 里给元素 toggle 对应类名，代码注释里写明了触发方式。类名是通用名，如与项目已有样式冲突，改名即可。"}},{"@type":"Question","name":"手机上能用吗？","acceptedAnswer":{"@type":"Answer","text":"页面做了响应式布局，窄屏下画廊单列、参数面板移到下方。生成代码本身是标准 CSS transition/transform，在现代移动浏览器可用；真机逐型号兼容未系统实测，见页内未核实项。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aitvanhf.cv/"},{"@type":"ListItem","position":2,"name":"CSS 过渡动画生成器","item":"https://aitvanhf.cv/css-transitions"}]}]}</script>
+<link rel="stylesheet" href="/style.css">
+<style>
+:root{--paper:#fafafa;--ink:#141414;--muted:#5c5c5c;--dim:#8a8a8a;--line:#dcdcdc;--line-dark:#141414;--accent:#002fa7;--stage:#f1f1ee;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px 64px}
+.crumb{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--dim);margin:0;padding:18px 0 14px;border-bottom:1px solid var(--line-dark)}
+.crumb a{color:var(--ink)}
+header{padding:52px 0 36px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 20px}
+.eyebrow i{display:none}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 18px;letter-spacing:-.03em;font-weight:800}
+h1 .hl{color:var(--accent)}
+.sub{color:var(--muted);font-size:16.5px;margin:0;max-width:640px}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:36px;border-top:1px solid var(--line-dark)}
+.stats div{padding:14px 36px 4px 0;margin-right:36px}
+.stats div b{display:block;font-family:var(--mono);font-size:26px;line-height:1.15;font-weight:600;letter-spacing:-.02em}
+.stats div span{font-size:12.5px;color:var(--dim)}
+.toolbar{margin:0;padding:16px 0;border-bottom:1px solid var(--line)}
+.toolbar-in{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 240px;max-width:340px}
+.search input{width:100%;background:#fff;border:1px solid var(--line-dark);border-radius:0;color:var(--ink);padding:10px 12px;font-size:14.5px;outline:none;font:inherit}
+.search input:focus{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.search input::placeholder{color:var(--dim)}
+.chips{display:flex;gap:0;flex-wrap:wrap;border:1px solid var(--line-dark)}
+.chip{background:#fff;border:0;border-right:1px solid var(--line);color:var(--muted);border-radius:0;padding:9px 16px;font-size:13.5px;cursor:pointer;font:inherit}
+.chip:last-child{border-right:0}
+.chip:hover{color:var(--ink);background:var(--stage)}
+.chip.on{background:var(--ink);color:#fff;font-weight:600}
+.count{font-family:var(--mono);color:var(--dim);font-size:12.5px;margin-left:auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:40px;margin-top:8px;align-items:start}
+@media(max-width:1020px){.layout{grid-template-columns:1fr}}
+.cat-head{display:flex;align-items:baseline;gap:14px;margin:40px 0 0;padding-bottom:10px;border-bottom:2px solid var(--line-dark)}
+.cat-head h2{font-size:20px;margin:0;letter-spacing:-.01em}
+.cat-head span{font-family:var(--mono);color:var(--dim);font-size:12px;letter-spacing:.05em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:0;border-left:1px solid var(--line)}
+.fx{background:#fff;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:0;cursor:pointer;text-align:left;color:var(--ink);font:inherit;width:100%;overflow:hidden;position:relative}
+.fx:hover{background:#fdfdfc}
+.fx.on{box-shadow:inset 0 0 0 2px var(--accent)}
+.fx .meta{padding:16px 18px 12px}
+.fx h3{margin:0 0 4px;font-size:15.5px;display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.fx h3 .tag{margin-left:auto;font-family:var(--mono);font-size:11px;font-weight:600;color:#fff;background:var(--accent);border-radius:0;padding:2px 8px;opacity:0}
+.fx.on h3 .tag{opacity:1}
+.fx p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.stage{background:var(--stage);background-image:radial-gradient(#cfcfc9 1px,transparent 1px);background-size:14px 14px;border-top:1px solid var(--line);height:158px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;padding:16px}
+.stage::after{content:"HOVER TO REPLAY";position:absolute;right:10px;bottom:8px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--dim);opacity:0}
+.fx:hover .stage::after{opacity:1}
+.empty{border:1px solid var(--line);padding:44px 20px;text-align:center;color:var(--muted)}
+.panel{background:#fff;border:1px solid var(--line-dark);border-top:4px solid var(--line-dark);border-radius:0;padding:22px;position:sticky;top:24px;margin-top:40px}
+@media(max-width:1020px){.panel{position:static;margin-top:8px}}
+.panel .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+.panel h2{font-size:22px;margin:0 0 4px;letter-spacing:-.02em}
+.panel .pdesc{color:var(--muted);font-size:13.5px;margin:0 0 20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ctl{margin-bottom:16px}
+.ctl label{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink);margin-bottom:7px}
+.ctl label b{font-family:var(--mono);color:var(--accent);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
+select{width:100%;background:#fff;border:1px solid var(--line-dark);border-radius:0;color:var(--ink);padding:10px 12px;font-size:14.5px;outline:none;font:inherit}
+select:focus{border-color:var(--accent)}
+.bezier{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.bezier input{width:100%;background:#fff;border:1px solid var(--line-dark);border-radius:0;color:var(--ink);padding:9px 4px;font-size:14px;text-align:center;outline:none;font-family:var(--mono)}
+.bezier input:focus{border-color:var(--accent)}
+.code-head{display:flex;align-items:center;justify-content:space-between;margin:20px 0 8px}
+.code-head span{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+pre{background:#141414;border:0;border-radius:0;padding:16px;font-size:12.5px;line-height:1.65;overflow:auto;max-height:330px;margin:0 0 14px;white-space:pre;color:#e8e8e8;font-family:var(--mono)}
+.btnrow{display:grid;grid-template-columns:1fr 1.6fr;gap:10px}
+button.copy{background:var(--accent);color:#fff;font-weight:600;border:1px solid var(--accent);border-radius:0;padding:13px;font-size:15px;cursor:pointer;font:inherit}
+button.copy:hover{background:#00247d}
+button.copy.done{background:var(--ink);border-color:var(--ink)}
+button.replay{background:#fff;color:var(--ink);border:1px solid var(--line-dark);border-radius:0;padding:13px;font-size:15px;cursor:pointer;font:inherit}
+button.replay:hover{background:var(--stage)}
+.note{color:var(--dim);font-size:12.5px;margin:12px 0 0}
+h2.sec{font-size:24px;margin:56px 0 0;padding-bottom:10px;border-bottom:2px solid var(--line-dark);letter-spacing:-.02em}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;border-left:1px solid var(--line)}
+.faq .qa{background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:18px 20px}
+.faq b{display:block;margin-bottom:6px;font-size:15px}
+.faq p{color:var(--muted);margin:0;font-size:14px}
+footer{margin-top:64px;color:var(--dim);font-size:13px;border-top:1px solid var(--line-dark);padding-top:20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.prose{max-width:820px}
+.prose p{color:var(--ink);font-size:15.5px;margin:14px 0}
+.prose ul{margin:10px 0 16px;padding-left:20px;color:var(--ink);font-size:15.5px}
+.prose li{margin:6px 0}
+.prose .note{color:var(--muted)}
+.byline{font-family:var(--mono);font-size:12.5px;color:var(--dim);letter-spacing:.04em;margin:14px 0 0}
+@media(max-width:560px){.wrap{padding:0 16px 52px}.grid{grid-template-columns:1fr}.count{display:none}header{padding-top:36px}.stats div{padding-right:20px;margin-right:20px}.chips{width:100%}.chip{flex:1;padding:9px 6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="crumb"><a href="/">AITVANHF.CV</a> &nbsp;/&nbsp; CSS TRANSITIONS</p>
+<header>
+<p class="eyebrow">Free tool — No sign-up — Pure front-end</p>
+<h1>CSS 过渡动画<span class="hl">生成器</span></h1>
+<p class="sub">24 种最常用的界面过渡，全部用真实组件实时预览。选一个效果，调时长、缓动和延迟，右侧代码实时生成，一键复制贴进你的项目。</p>
+<div class="stats">
+<div><b>24</b><span>种效果</span></div>
+<div><b>5</b><span>个分类</span></div>
+<div><b>0</b><span>外部请求</span></div>
+<div><b>免费</b><span>可商用 · 无需署名</span></div>
+</div>
+</header>
+
+<div class="toolbar"><div class="toolbar-in">
+<div class="search"><input id="q" type="search" placeholder="搜索效果，如：弹窗 / 悬停 / 加载" aria-label="搜索效果"></div>
+<div class="chips" id="chips"></div>
+<span class="count" id="count"></span>
+</div></div>
+
+<div class="layout">
+<main id="gallery"></main>
+
+<aside class="panel">
+<p class="kicker">Selected effect</p>
+<h2 id="panelTitle">淡入上浮</h2>
+<p class="pdesc" id="panelDesc"></p>
+<div class="ctl">
+<label>时长 duration <b id="durVal">0.45s</b></label>
+<input type="range" id="dur" min="0.05" max="2" step="0.05" value="0.45">
+</div>
+<div class="ctl">
+<label>缓动 easing</label>
+<select id="ease">
+<option value="ease">ease（默认）</option>
+<option value="ease-out" selected>ease-out（快出慢停）</option>
+<option value="ease-in">ease-in（慢起快收）</option>
+<option value="ease-in-out">ease-in-out（两头慢）</option>
+<option value="linear">linear（匀速）</option>
+<option value="cubic-bezier(.34,1.56,.64,1)">弹性回弹</option>
+<option value="cubic-bezier(.22,1,.36,1)">顺滑长尾</option>
+<option value="custom">自定义 cubic-bezier…</option>
+</select>
+<div class="bezier" id="bezier" style="display:none">
+<input type="text" id="b1" value="0.34" aria-label="x1"><input type="text" id="b2" value="1.56" aria-label="y1">
+<input type="text" id="b3" value="0.64" aria-label="x2"><input type="text" id="b4" value="1" aria-label="y2">
+</div>
+</div>
+<div class="ctl">
+<label>延迟 delay <b id="delayVal">0s</b></label>
+<input type="range" id="delay" min="0" max="1" step="0.05" value="0">
+</div>
+<div class="code-head"><span>CSS Output</span><span id="trigger"></span></div>
+<pre id="code"></pre>
+<div class="btnrow">
+<button class="replay" id="replay" type="button">▶ 重播</button>
+<button class="copy" id="copy" type="button">复制 CSS 代码</button>
+</div>
+<p class="note">代码可自由商用，无需署名。本页除 Cloudflare Web Analytics 统计脚本（无 Cookie）外不加载外部资源，你的操作数据不上传。</p>
+</aside>
+</div>
+
+<h2 class="sec">结论</h2>
+<div class="prose">
+<p>先说清身份：这个生成器是本站自有工具，不是第三方产品核查，所以下面写的是它的实际功能与边界，不写用户数、点击量这类本站没有统计、也无从核实的数据。</p>
+<p>结论：免费、免登录、不用绑卡，打开页面就能用。共 24 种效果（入场 5、悬停 5、展开/切换 5、列表/加载 5、反馈 4），全部用真实组件（卡片、按钮、菜单、弹窗、抽屉、列表、开关等）实时预览，可搜索、按分类筛选；时长、缓动、延迟三个参数可调，右侧 CSS 代码实时生成，一键复制。生成的代码是原生 CSS、无任何依赖，可自由用于个人与商业项目，无需署名。</p>
+<p>要留意的一点：悬停类和骨架屏的代码贴上就能用；加类名类（弹窗、抽屉、下拉菜单、手风琴、入场类等）生成的是 CSS 部分，触发还需要你在自己的 JS 里给元素 toggle 对应类名，生成代码的注释里写明了加哪个类。</p>
+<p class="byline">核查人：核查员老E · 核查日期 2026-12-23</p>
+</div>
+
+<h2 class="sec">怎么用</h2>
+<div class="faq">
+<div class="qa"><b>1. 选效果</b><p>用搜索或分类筛选找到想要的效果，悬停卡片可重播预览，点选后右侧代码同步切换。</p></div>
+<div class="qa"><b>2. 调参数</b><p>时长控制快慢，缓动控制节奏（回弹选「弹性」或自定义 cubic-bezier），延迟控制晚多久开始。列表错峰、骨架屏等已内置合理节奏。</p></div>
+<div class="qa"><b>3. 复制代码</b><p>生成的 CSS 带注释说明触发方式：悬停类贴上就能用；加类名类在 JS 里给元素 toggle 对应类名即可。</p></div>
+</div>
+
+<h2 class="sec">实测情况</h2>
+<div class="prose">
+<p>以下为本站对自有工具的文字实测记录（本页暂无实测截图，生成器本身就在上方，可直接操作验证）：</p>
+<ul>
+<li>24 种效果均可在画廊中点选，悬停卡片重播预览，入场类效果滚动进视口时自动播一次；搜索按效果名、说明和关键词匹配，分类筛选与搜索可叠加，无匹配时显示空状态提示。</li>
+<li>参数范围（以页面代码为准）：时长 0.05–2 秒、延迟 0–1 秒；缓动含 ease、ease-out、ease-in、ease-in-out、linear、弹性回弹、顺滑长尾 7 个预设，外加自定义 cubic-bezier 四个数字输入。骨架屏与打字机在时长调得太短时，预览会自动抬到可看清的速度（骨架屏 1.4 秒、打字机 1.6 秒）。</li>
+<li>复制走浏览器 Clipboard API，失败时自动降级为选中文本复制，仍失败会提示手动复制。</li>
+<li>纯前端运行：生成器只引用本站同源的 /style.css，不加载外部字体或图片；页面自 2026-12-24 起加载 Cloudflare Web Analytics 统计脚本（按官方说明不使用 Cookie/localStorage），你选的效果和调的参数只在浏览器里处理，不上传服务器。统计口径与<a href="/privacy">隐私政策</a>的写法一致。</li>
+<li>预览尊重系统的「减少动态效果」设置（prefers-reduced-motion）：开启时预览动画关闭。注意生成的代码里没有附带这条媒体查询，正式项目建议自己补上，见下方限制。</li>
+</ul>
+</div>
+
+<h2 class="sec">限制明细</h2>
+<div class="prose">
+<ul>
+<li>只生成 CSS，不生成 JS：加类名类的触发逻辑（toggle 类名、进度条设宽度、数字滚动计数）需要你自己写几行，注释里给了触发方式和示例。</li>
+<li>类名是通用名（.card、.btn、.drawer 等），与项目已有样式重名会互相覆盖，贴入后按你的命名改掉即可；元素原有的 transform/transition 也可能覆盖生成代码，这是「贴了没效果」最常见的原因。</li>
+<li>个别效果有写死的假设值需要按内容改：下拉菜单/手风琴展开高度（max-height）要改成内容实际高度略大一点；标签页指示块宽度按 2 个标签算（calc(50% - 4px)），标签更多要改比例；打字机 steps(18) 约等于字符数，文本长短不同要调整。</li>
+<li>生成代码不含 prefers-reduced-motion 处理，也不含浏览器前缀（渐变边框的 mask 已带 -webkit- 写法）。现代浏览器对 transition、transform、cubic-bezier 的支持已很普遍，但本站未逐版本实测，见未核实项。</li>
+<li>模糊显现（filter: blur）与大面积阴影动画在低端设备上可能掉帧，移动端慎用或缩短时长。</li>
+<li>效果范围就是这 24 种界面常用过渡，没有关键帧动画编辑器、没有导出文件、没有保存/分享配置功能；刷新页面参数回到默认。</li>
+</ul>
+</div>
+
+<h2 class="sec">同类对比</h2>
+<div class="prose">
+<p>只写可核实的共性，不编造其他工具的数据：</p>
+<ul>
+<li>和手写 CSS 比：手写完全可控、不用迁就模板；生成器省的是查缓动曲线、试参数和写样板代码的时间，适合「知道要什么效果、懒得调数值」的场景。复制走的代码就是普通 CSS，之后手改不受任何限制。</li>
+<li>和动画库（如整包引入的 CSS 动画库）比：库的效果数量通常更多，但要引入整个文件、按它的类名规范用；这里只复制你需要的那一段，零依赖、体积最小，代价是效果只有 24 种。</li>
+<li>和其他在线生成器比：挑选时建议看三点——是否要登录/付费才能复制完整代码、生成代码是否带水印或强制署名、是否加载大量外部脚本。本站这页三点都是免登录、免费商用无署名、纯前端运行（仅加载 Cloudflare 无 Cookie 统计脚本）；其他工具的具体条款本站未逐一核查，不下结论。</li>
+</ul>
+</div>
+
+<h2 class="sec">未核实项</h2>
+<div class="prose">
+<ul>
+<li>各浏览器逐版本兼容性：未做系统兼容矩阵测试，只按标准 CSS 语法编写；旧版浏览器（尤其不支持 CSS 变量或 mask-composite 的）预览与生成代码的表现未核实。</li>
+<li>移动端真机表现：页面有响应式布局，但未在多型号真机上逐一实测触摸重播与复制的成功率。</li>
+<li>生成代码在 React/Vue 等框架中的具体接法：未逐一验证，原理上是给元素加类名，各框架用自己的 class 绑定方式即可。</li>
+<li>使用量与效果数据：本站 2026-12-24 起才启用 Cloudflare Web Analytics，此前这个工具被多少人用过、复制过多少次本站不知道，也不编造；统计也数不到复制次数。</li>
+</ul>
+</div>
+
+<h2 class="sec">常见问题</h2>
+<div class="faq">
+<div class="qa"><b>生成的代码可以商用吗？</b><p>可以。所有效果都是通用 CSS 技巧的原创实现，生成的代码可自由用于个人与商业项目，无需署名。</p></div>
+<div class="qa"><b>需要登录或付费吗？</b><p>不需要。纯前端运行，你的操作不上传；页面只加载 Cloudflare Web Analytics 无 Cookie 统计脚本，打开页面即可使用。</p></div>
+<div class="qa"><b>cubic-bezier 自定义怎么填？</b><p>缓动选「自定义」后填四个数字，前后两个在 0–1 之间，中间两个可超出范围做出回弹。预览实时更新。</p></div>
+<div class="qa"><b>贴到项目里没效果？</b><p>多半是元素已有的 transform/transition 被覆盖，或触发方式对不上。看生成代码里的注释：悬停类靠 :hover，加类名类需要 JS toggle。</p></div>
+<div class="qa"><b>代码能直接贴进项目吗？</b><p>悬停类和骨架屏贴上就能用；加类名类生成的是 CSS 部分，还需在 JS 里 toggle 对应类名，注释写明了触发方式。类名通用，与项目冲突改名即可。</p></div>
+<div class="qa"><b>手机上能用吗？</b><p>页面响应式布局，窄屏单列、参数面板下移；生成代码是标准 CSS，现代移动浏览器可用。真机逐型号兼容未系统实测，见未核实项。</p></div>
+</div>
+
+<h2 class="sec">更新日志</h2>
+<div class="prose">
+<ul>
+<li>2026-12-23：扩为长文，补结论、实测情况、限制明细、同类对比、未核实项与 FAQ，署名核查员老E；生成器功能不变。</li>
+<li>2026-12-23：视觉重做为编辑排版/瑞士风格（纸面浅底、克莱因蓝单强调色、直角卡片网格），24 种效果与参数/复制逻辑未动。</li>
+<li>2026-12-23：效果由 8 种扩到 24 种（入场/悬停/展开切换/列表加载/反馈五分类），加搜索、分类筛选与真实组件预览。</li>
+<li>2026-12-23：首版上线，8 种原创过渡效果，纯前端、免登录、一键复制。</li>
+</ul>
+</div>
+
+<footer>
+<p>内容由 AI 参与整理。本站规矩：没核实到的明确标注，绝不把「官方声称」写成「实测」。</p>
+<p>© 2026 aitvanhf.cv · 托管于 Cloudflare Worker（免费版） · <a href="/factcheck">事实核查工具（内测）</a> · <a href="/about">关于本站</a> · <a href="/privacy">隐私政策</a> · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a> · <a href="/en">EN</a></p>
+</footer>
+</div>
+<style>
+/* ===== 预览组件（时长/缓动/延迟由 JS 注入 CSS 变量） ===== */
+.pv{--d:.45s;--e:ease-out;--dl:0s;font-size:13.5px}
+.ui-card{width:196px;background:#fff;border:1px solid #c9c9c4;border-radius:4px;padding:14px 16px}
+.ui-card .t{font-weight:700;font-size:14.5px;margin-bottom:3px}
+.ui-card .s{color:var(--muted);font-size:12.5px;line-height:1.5}
+.ui-card .row{display:flex;align-items:center;gap:8px;margin-top:11px}
+.avatar{width:26px;height:26px;border-radius:50%;background:var(--accent);flex:none}
+.pill{font-size:11px;color:var(--accent);border:1px solid var(--accent);border-radius:2px;padding:1px 8px;font-weight:600}
+.ui-btn{background:var(--ink);color:#fff;font-weight:600;border:1px solid var(--ink);border-radius:2px;padding:11px 28px;font-size:14.5px;cursor:pointer;position:relative;overflow:hidden;font:inherit}
+.ui-btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line-dark)}
+.ui-input{width:200px;background:#fff;border:1px solid #c9c9c4;border-radius:2px;padding:11px 14px;color:var(--muted)}
+/* 入场 */
+.fx-fadeup .ui-card{opacity:0;transform:translateY(22px);transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-fadeup .ui-card{opacity:1;transform:none}
+.fx-pop .ui-card{opacity:0;transform:scale(.82);transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-pop .ui-card{opacity:1;transform:scale(1)}
+.fx-slidein .ui-card{opacity:0;transform:translateX(-46px);transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-slidein .ui-card{opacity:1;transform:none}
+.fx-blur .ui-card{opacity:0;filter:blur(12px);transform:scale(1.04);transition:opacity var(--d) var(--e) var(--dl),filter var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-blur .ui-card{opacity:1;filter:blur(0);transform:none}
+.fx-flip{perspective:700px}
+.fx-flip .ui-card{opacity:0;transform:rotateX(64deg) translateY(16px);transform-origin:50% 100%;transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-flip .ui-card{opacity:1;transform:none}
+/* 悬停 */
+.fx-lift .ui-card{transition:transform var(--d) var(--e) var(--dl),box-shadow var(--d) var(--e) var(--dl),border-color var(--d) var(--e) var(--dl)}
+.stage.play .fx-lift .ui-card{transform:translateY(-8px) scale(1.03);box-shadow:0 10px 24px rgba(0,0,0,.14);border-color:var(--ink)}
+.fx-fill .ui-btn.ghost{z-index:0;transition:color var(--d) var(--e) var(--dl),border-color var(--d) var(--e) var(--dl)}
+.fx-fill .ui-btn.ghost::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;transition:transform var(--d) var(--e) var(--dl);z-index:-1}
+.stage.play .fx-fill .ui-btn.ghost{color:#fff;border-color:var(--accent)}
+.stage.play .fx-fill .ui-btn.ghost::before{transform:scaleX(1)}
+.ui-photo{width:208px;height:118px;border-radius:2px;position:relative;overflow:hidden;border:1px solid #c9c9c4;background:#d8dde6}
+.ui-photo .scene{position:absolute;inset:0;background:#b9c4d6;transition:transform var(--d) var(--e) var(--dl)}.ui-photo .scene::before{content:"";position:absolute;right:26px;top:16px;width:34px;height:34px;border-radius:50%;background:#f4f1e6}.ui-photo .scene::after{content:"";position:absolute;left:0;right:0;bottom:0;height:44px;background:#7e8ca3;clip-path:polygon(0 100%,26% 30%,48% 72%,70% 18%,100% 66%,100% 100%)}
+.ui-photo .cap{position:absolute;left:13px;bottom:10px;font-weight:700;color:#fff;z-index:1}
+.ui-photo .cap small{display:block;font-weight:400;color:#e8ecf2;font-size:11.5px}
+.fx-zoom .ui-photo .scene{transform:scale(1)}
+.stage.play .fx-zoom .ui-photo .scene{transform:scale(1.16)}
+.fx-border .ui-card{position:relative}
+.fx-border .ui-card::before{content:"";position:absolute;inset:-1px;border-radius:5px;padding:1.5px;background:linear-gradient(120deg,var(--accent),#6a8fd8,var(--ink));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity var(--d) var(--e) var(--dl)}
+.stage.play .fx-border .ui-card::before{opacity:1}
+.fx-shadow .ui-btn{box-shadow:0 2px 6px rgba(0,0,0,.18);transition:box-shadow var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-shadow .ui-btn{box-shadow:0 14px 28px rgba(0,47,167,.35);transform:translateY(-3px)}
+/* 展开/切换 */
+.ui-menu{width:202px}
+.ui-menu .bar{background:#fff;border:1px solid #c9c9c4;border-radius:2px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.ui-menu .bar .chev{color:var(--muted);transition:transform var(--d) var(--e) var(--dl)}
+.ui-menu .body{max-height:0;opacity:0;overflow:hidden;transition:max-height var(--d) var(--e) var(--dl),opacity var(--d) var(--e) var(--dl)}
+.ui-menu .body div{background:#fff;border:1px solid var(--line);border-top:0;padding:9px 14px;color:var(--muted)}
+.ui-menu .body div:last-child{border-radius:0}
+.stage.play .fx-drop .body{max-height:96px;opacity:1}
+.stage.play .fx-drop .chev{transform:rotate(180deg)}
+.ui-acc{width:212px;display:flex;flex-direction:column;gap:7px}
+.ui-acc .item{background:#fff;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.ui-acc .head{padding:9px 13px;display:flex;justify-content:space-between}
+.ui-acc .head .chev{color:var(--muted);transition:transform var(--d) var(--e) var(--dl)}
+.ui-acc .body{max-height:0;opacity:0;overflow:hidden;transition:max-height var(--d) var(--e) var(--dl),opacity var(--d) var(--e) var(--dl)}
+.ui-acc .body p{margin:0;padding:0 13px 11px;color:var(--muted);font-size:12.5px;line-height:1.55}
+.stage.play .fx-acc .item.open .body{max-height:64px;opacity:1}
+.stage.play .fx-acc .item.open .chev{transform:rotate(180deg)}
+.ui-tabs{width:216px}
+.ui-tabs .heads{position:relative;display:flex;background:#e9e9e5;border:1px solid var(--line);border-radius:2px;padding:4px;margin-bottom:10px}
+.ui-tabs .heads .glider{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--ink);border-radius:2px;transition:transform var(--d) var(--e) var(--dl)}
+.ui-tabs .heads span{flex:1;text-align:center;position:relative;z-index:1;padding:6px 0;color:var(--muted);transition:color var(--d) var(--e) var(--dl)}
+.ui-tabs .heads span:first-of-type{color:#fff;font-weight:600}
+.stage.play .fx-tabs .glider{transform:translateX(100%)}
+.stage.play .fx-tabs .heads span:first-of-type{color:var(--muted);font-weight:400}
+.stage.play .fx-tabs .heads span:last-of-type{color:#fff;font-weight:600}
+.ui-tabs .pane{background:#fff;border:1px solid var(--line);border-radius:2px;padding:12px 14px;color:var(--muted);font-size:12.5px}
+.ui-modalwrap{width:216px;height:126px;position:relative;border-radius:2px;overflow:hidden;background:#e9e9e5;border:1px solid var(--line)}
+.ui-modalwrap .backdrop{position:absolute;inset:0;background:rgba(20,20,20,.45);opacity:0;transition:opacity var(--d) var(--e) var(--dl)}
+.ui-modalwrap .modal{position:absolute;left:50%;top:50%;width:158px;transform:translate(-50%,-38%) scale(.94);opacity:0;background:#fff;border:1px solid #c9c9c4;border-radius:2px;padding:13px 15px;box-shadow:0 12px 28px rgba(0,0,0,.18);transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.ui-modalwrap .modal b{display:block;margin-bottom:3px}
+.ui-modalwrap .modal span{color:var(--muted);font-size:12px}
+.stage.play .fx-modal .backdrop{opacity:1}
+.stage.play .fx-modal .modal{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.ui-drawerwrap{width:216px;height:126px;position:relative;border-radius:2px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ui-drawerwrap .page{padding:13px 15px;color:var(--muted);font-size:12.5px}
+.ui-drawerwrap .page b{color:var(--ink);display:block;font-size:13.5px;margin-bottom:4px}
+.ui-drawerwrap .drawer{position:absolute;top:0;right:0;bottom:0;width:118px;background:#fff;border-left:1px solid #c9c9c4;padding:13px 15px;transform:translateX(105%);transition:transform var(--d) var(--e) var(--dl);box-shadow:-10px 0 24px rgba(0,0,0,.12)}
+.ui-drawerwrap .drawer div{padding:5px 0;color:var(--ink);border-bottom:1px solid var(--line)}
+.stage.play .fx-drawer .drawer{transform:none}
+/* 列表/加载 */
+.ui-list{width:208px;display:flex;flex-direction:column;gap:8px}
+.ui-list .li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:2px;padding:8px 12px;opacity:0;transform:translateY(12px);transition:opacity var(--d) var(--e),transform var(--d) var(--e)}
+.ui-list .li small{margin-left:auto;color:var(--dim)}
+.stage.play .fx-stagger .li{opacity:1;transform:none}
+.stage.play .fx-stagger .li:nth-child(1){transition-delay:var(--dl)}
+.stage.play .fx-stagger .li:nth-child(2){transition-delay:calc(var(--dl) + .09s)}
+.stage.play .fx-stagger .li:nth-child(3){transition-delay:calc(var(--dl) + .18s)}
+.ui-skel{width:204px;display:flex;flex-direction:column;gap:11px}
+.ui-skel .sk{height:15px;border-radius:2px;background:linear-gradient(90deg,#e3e3de 25%,#f4f4f0 50%,#e3e3de 75%);background-size:200% 100%;animation:shimmer var(--d) linear var(--dl) infinite}
+.ui-skel .sk:nth-child(1){width:58%}.ui-skel .sk:nth-child(3){width:76%}.ui-skel .sk:nth-child(4){width:44%}
+@keyframes shimmer{from{background-position:180% 0}to{background-position:-20% 0}}
+.ui-num{text-align:center}
+.ui-num .big{font-size:42px;font-weight:700;line-height:1.1;font-family:var(--mono);letter-spacing:-.03em;color:var(--ink)}
+.ui-num .cap{color:var(--muted);font-size:12.5px}
+.fx-num .big{opacity:0;transform:translateY(14px) scale(.94);transition:opacity var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-num .big{opacity:1;transform:none}
+.ui-progress{width:210px}
+.ui-progress .lab{display:flex;justify-content:space-between;color:var(--muted);font-size:12.5px;margin-bottom:8px}
+.ui-progress .track{height:8px;border-radius:0;background:#e3e3de;overflow:hidden}
+.ui-progress .fill{height:100%;width:0;border-radius:0;background:var(--accent);transition:width var(--d) var(--e) var(--dl)}
+.stage.play .fx-progress .fill{width:78%}
+.ui-type{width:212px;background:#141414;border:1px solid #141414;border-radius:2px;padding:14px 16px;font-family:var(--mono);font-size:13px;color:#e8e8e8}
+.ui-type .caret{display:inline-block;width:8px;height:15px;background:#fff;vertical-align:-2px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fx-type .line{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;transition:max-width var(--d) steps(18) var(--dl)}
+.stage.play .fx-type .line{max-width:170px}
+/* 反馈 */
+.ui-like{display:flex;flex-direction:column;align-items:center;gap:7px}
+.ui-like .heart{font-size:44px;line-height:1;color:#c9c9c4;transition:color var(--d) var(--e) var(--dl),transform var(--d) var(--e) var(--dl)}
+.ui-like span{color:var(--muted);font-size:12.5px}
+.stage.play .fx-like .heart{color:#d92d20;transform:scale(1.28)}
+.ui-switchrow{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:2px;padding:13px 16px;width:208px}
+.ui-switch{width:52px;height:30px;border-radius:999px;background:#d5d5d0;position:relative;flex:none;transition:background var(--d) var(--e) var(--dl)}
+.ui-switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transition:transform var(--d) var(--e) var(--dl)}
+.stage.play .fx-switch .ui-switch{background:var(--accent)}
+.stage.play .fx-switch .ui-switch::after{transform:translateX(22px)}
+.ui-check{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:2px;padding:13px 16px;width:208px}
+.ui-check .box{width:26px;height:26px;border-radius:2px;border:2px solid #a8a8a2;position:relative;flex:none;transition:background var(--d) var(--e) var(--dl),border-color var(--d) var(--e) var(--dl)}
+.ui-check .box::after{content:"";position:absolute;left:8px;top:4px;width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) scale(0);transition:transform var(--d) var(--e) var(--dl)}
+.ui-check .txt{transition:color var(--d) var(--e) var(--dl)}
+.stage.play .fx-check .box{background:var(--accent);border-color:var(--accent)}
+.stage.play .fx-check .box::after{transform:rotate(45deg) scale(1)}
+.stage.play .fx-check .txt{color:var(--muted);text-decoration:line-through}
+.fx-shake .ui-input{border-color:#d92d20;color:#d92d20}
+.stage.play .fx-shake .ui-input{animation:shake var(--d) var(--e) var(--dl)}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.pv *,.pv *::before,.pv *::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+<script>
+var CATS = [
+ {id:"enter", name:"入场", hint:"元素第一次出现时"},
+ {id:"hover", name:"悬停", hint:"鼠标移上去时"},
+ {id:"toggle", name:"展开 / 切换", hint:"点击展开、切换状态"},
+ {id:"list", name:"列表 / 加载", hint:"列表与等待状态"},
+ {id:"feedback", name:"反馈", hint:"操作后的即时回应"}
+];
+function cardPV(cls, title, sub){
+  return '<div class="pv '+cls+'"><div class="ui-card"><div class="t">'+title+'</div><div class="s">'+sub+'</div><div class="row"><span class="avatar"></span><span class="pill">新消息</span></div></div></div>';
+}
+var EFFECTS = [
+ /* 入场 */
+ {id:"fadeup",cat:"enter",name:"淡入上浮",desc:"卡片淡入并轻轻上浮，最稳妥的入场",kw:"fade 入场 出现 卡片",trigger:"加类名触发",pv:cardPV("fx-fadeup","项目更新","刚刚推送了 3 条新动态"),
+  css:function(d,e,dl){return "/* 淡入上浮：JS 给元素加 .show 类触发 */\n.reveal {\n  opacity: 0;\n  transform: translateY(22px);\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.reveal.show { opacity: 1; transform: none; }";}},
+ {id:"pop",cat:"enter",name:"缩放弹入",desc:"从小放大到正常尺寸，配弹性缓动更活泼",kw:"scale pop 弹入 放大 入场",trigger:"加类名触发",pv:cardPV("fx-pop","欢迎回来","你的工作台已准备好"),
+  css:function(d,e,dl){return "/* 缩放弹入：JS 给元素加 .show 类触发，建议配弹性缓动 */\n.pop {\n  opacity: 0;\n  transform: scale(.82);\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.pop.show { opacity: 1; transform: scale(1); }";}},
+ {id:"slidein",cat:"enter",name:"侧滑入场",desc:"从左侧滑入并淡入，适合通知与侧栏内容",kw:"slide 滑入 入场 通知",trigger:"加类名触发",pv:cardPV("fx-slidein","新通知","有人评论了你的帖子"),
+  css:function(d,e,dl){return "/* 侧滑入场：JS 给元素加 .show 类触发 */\n.slide-in {\n  opacity: 0;\n  transform: translateX(-46px);\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.slide-in.show { opacity: 1; transform: none; }";}},
+ {id:"blur",cat:"enter",name:"模糊显现",desc:"从模糊到清晰，高级感入场，适合图片与标题",kw:"blur 模糊 入场 图片 标题",trigger:"加类名触发",pv:cardPV("fx-blur","本周精选","为你整理了 12 篇文章"),
+  css:function(d,e,dl){return "/* 模糊显现：JS 给元素加 .show 类触发 */\n.blur-in {\n  opacity: 0;\n  filter: blur(12px);\n  transform: scale(1.04);\n  transition: opacity "+d+" "+e+" "+dl+",\n              filter "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.blur-in.show { opacity: 1; filter: blur(0); transform: none; }";}},
+ {id:"flip",cat:"enter",name:"翻转入场",desc:"绕底边翻转立起，适合卡片与数据面板",kw:"flip 翻转 3d 入场 卡片",trigger:"加类名触发",pv:cardPV("fx-flip","数据概览","今日访问量 +18%"),
+  css:function(d,e,dl){return "/* 翻转入场：父容器加 perspective，JS 给元素加 .show */\n.flip-wrap { perspective: 700px; }\n.flip-in {\n  opacity: 0;\n  transform: rotateX(64deg) translateY(16px);\n  transform-origin: 50% 100%;\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.flip-in.show { opacity: 1; transform: none; }";}},
+ /* 悬停 */
+ {id:"lift",cat:"hover",name:"卡片上浮",desc:"悬停时卡片上浮放大，阴影加深",kw:"hover 卡片 上浮 缩放 阴影",trigger:"悬停触发",pv:cardPV("fx-lift","产品卡片","悬停看看效果"),
+  css:function(d,e,dl){return "/* 卡片上浮：鼠标悬停触发 */\n.card {\n  transition: transform "+d+" "+e+" "+dl+",\n              box-shadow "+d+" "+e+" "+dl+";\n}\n.card:hover {\n  transform: translateY(-8px) scale(1.03);\n  box-shadow: 0 10px 24px rgba(0,0,0,.14);\n}";}},
+ {id:"fill",cat:"hover",name:"按钮填充",desc:"悬停时色块从左扫过填满按钮",kw:"hover 按钮 填充 扫过",trigger:"悬停触发",pv:'<div class="pv fx-fill"><button class="ui-btn ghost" type="button">开始使用</button></div>',
+  css:function(d,e,dl){return "/* 按钮填充：鼠标悬停触发，按钮需 position:relative + overflow:hidden */\n.btn {\n  position: relative; overflow: hidden; z-index: 0;\n  transition: color "+d+" "+e+" "+dl+";\n}\n.btn::before {\n  content: \"\"; position: absolute; inset: 0; z-index: -1;\n  background: #002fa7;\n  transform: scaleX(0); transform-origin: 0 50%;\n  transition: transform "+d+" "+e+" "+dl+";\n}\n.btn:hover { color: #fff; }\n.btn:hover::before { transform: scaleX(1); }";}},
+ {id:"zoom",cat:"hover",name:"图片放大",desc:"悬停时图片平滑放大，容器裁切不溢出",kw:"hover 图片 放大 zoom 封面",trigger:"悬停触发",pv:'<div class="pv fx-zoom"><div class="ui-photo"><div class="scene"></div><div class="cap">城市夜景<small>悬停放大查看</small></div></div></div>',
+  css:function(d,e,dl){return "/* 图片放大：容器 overflow:hidden，悬停放大内层图片 */\n.thumb { overflow: hidden; border-radius: 14px; }\n.thumb img {\n  display: block; width: 100%;\n  transition: transform "+d+" "+e+" "+dl+";\n}\n.thumb:hover img { transform: scale(1.16); }";}},
+ {id:"border",cat:"hover",name:"渐变边框",desc:"悬停时浮现一圈渐变描边",kw:"hover 边框 渐变 描边 卡片",trigger:"悬停触发",pv:cardPV("fx-border","精选方案","悬停看边框变化"),
+  css:function(d,e,dl){return "/* 渐变边框：鼠标悬停触发，卡片需 position:relative */\n.card { position: relative; border-radius: 4px; }\n.card::before {\n  content: \"\"; position: absolute; inset: -1px;\n  border-radius: 5px; padding: 1.5px;\n  background: linear-gradient(120deg,#002fa7,#6a8fd8,#141414);\n  -webkit-mask: linear-gradient(#000 0 0) content-box,\n                linear-gradient(#000 0 0);\n  -webkit-mask-composite: xor; mask-composite: exclude;\n  opacity: 0;\n  transition: opacity "+d+" "+e+" "+dl+";\n}\n.card:hover::before { opacity: 1; }";}},
+ {id:"shadow",cat:"hover",name:"按钮光晕",desc:"悬停时按钮上浮并泛起彩色光晕阴影",kw:"hover 按钮 阴影 光晕 发光",trigger:"悬停触发",pv:'<div class="pv fx-shadow"><button class="ui-btn" type="button">立即开通</button></div>',
+  css:function(d,e,dl){return "/* 按钮光晕：鼠标悬停触发 */\n.btn {\n  box-shadow: 0 2px 6px rgba(0,0,0,.18);\n  transition: box-shadow "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.btn:hover {\n  transform: translateY(-3px);\n  box-shadow: 0 14px 28px rgba(0,47,167,.35);\n}";}},
+ /* 展开/切换 */
+ {id:"dropdown",cat:"toggle",name:"下拉菜单",desc:"菜单平滑展开，箭头同步旋转",kw:"dropdown 下拉 菜单 展开",trigger:"加类名触发",pv:'<div class="pv fx-drop"><div class="ui-menu"><div class="bar">选择城市 <span class="chev">▾</span></div><div class="body"><div>北京</div><div>上海</div></div></div></div>',
+  css:function(d,e,dl){return "/* 下拉菜单：JS 给容器加 .open 类触发 */\n.dropdown .chev { transition: transform "+d+" "+e+" "+dl+"; }\n.dropdown .body {\n  max-height: 0; opacity: 0; overflow: hidden;\n  transition: max-height "+d+" "+e+" "+dl+",\n              opacity "+d+" "+e+" "+dl+";\n}\n.dropdown.open .chev { transform: rotate(180deg); }\n.dropdown.open .body {\n  max-height: 240px; /* 改成内容实际高度略大一点 */\n  opacity: 1;\n}";}},
+ {id:"accordion",cat:"toggle",name:"手风琴",desc:"问答列表逐项展开收起",kw:"accordion 手风琴 折叠 问答 faq",trigger:"加类名触发",pv:'<div class="pv fx-acc"><div class="ui-acc"><div class="item open"><div class="head">如何退款？<span class="chev">▾</span></div><div class="body"><p>在订单页点「申请退款」，1–3 个工作日原路退回。</p></div></div><div class="item"><div class="head">支持哪些支付？<span class="chev">▾</span></div></div></div></div>',
+  css:function(d,e,dl){return "/* 手风琴：JS 给当前项加 .open 类（同时移除其他项的） */\n.acc .chev { transition: transform "+d+" "+e+" "+dl+"; }\n.acc .body {\n  max-height: 0; opacity: 0; overflow: hidden;\n  transition: max-height "+d+" "+e+" "+dl+",\n              opacity "+d+" "+e+" "+dl+";\n}\n.acc .item.open .chev { transform: rotate(180deg); }\n.acc .item.open .body { max-height: 160px; opacity: 1; }";}},
+ {id:"tabs",cat:"toggle",name:"标签页滑动",desc:"选中指示块在标签间平滑滑动",kw:"tabs 标签页 切换 滑动 指示",trigger:"加类名触发",pv:'<div class="pv fx-tabs"><div class="ui-tabs"><div class="heads"><i class="glider"></i><span>概览</span><span>明细</span></div><div class="pane">当前标签的内容区域</div></div></div>',
+  css:function(d,e,dl){return "/* 标签页滑动：.glider 为绝对定位指示块，JS 切换 .active */\n.tabs .heads { position: relative; display: flex; }\n.tabs .glider {\n  position: absolute; top: 4px; bottom: 4px; left: 4px;\n  width: calc(50% - 4px); /* 按标签数量调整 */\n  transition: transform "+d+" "+e+" "+dl+";\n}\n.tabs[data-active=\"2\"] .glider { transform: translateX(100%); }\n.tabs .head { flex: 1; position: relative; z-index: 1;\n  transition: color "+d+" "+e+" "+dl+"; }";}},
+ {id:"modal",cat:"toggle",name:"弹窗",desc:"遮罩淡入 + 弹窗缩放上浮出现",kw:"modal 弹窗 对话框 遮罩",trigger:"加类名触发",pv:'<div class="pv fx-modal"><div class="ui-modalwrap"><div class="backdrop"></div><div class="modal"><b>确认删除？</b><span>此操作不可撤销</span></div></div></div>',
+  css:function(d,e,dl){return "/* 弹窗：JS 给外层加 .open 类触发 */\n.modal-wrap .backdrop {\n  opacity: 0;\n  transition: opacity "+d+" "+e+" "+dl+";\n}\n.modal-wrap .modal {\n  opacity: 0;\n  transform: translate(-50%,-38%) scale(.94);\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.modal-wrap.open .backdrop { opacity: 1; }\n.modal-wrap.open .modal {\n  opacity: 1;\n  transform: translate(-50%,-50%) scale(1);\n}";}},
+ {id:"drawer",cat:"toggle",name:"侧边抽屉",desc:"面板从右侧滑入，适合筛选与详情",kw:"drawer 抽屉 侧边栏 滑入 面板",trigger:"加类名触发",pv:'<div class="pv fx-drawer"><div class="ui-drawerwrap"><div class="page"><b>商品列表</b>点筛选打开抽屉</div><div class="drawer"><div>价格区间</div><div>品牌</div><div>评分</div></div></div></div>',
+  css:function(d,e,dl){return "/* 侧边抽屉：JS 给抽屉加 .open 类触发 */\n.drawer {\n  position: fixed; top: 0; right: 0; bottom: 0;\n  width: 320px; max-width: 86vw;\n  transform: translateX(105%);\n  transition: transform "+d+" "+e+" "+dl+";\n  box-shadow: -10px 0 24px rgba(0,0,0,.12);\n}\n.drawer.open { transform: none; }";}},
+
+];
+</script>
+<script>
+EFFECTS.push(
+ /* 列表/加载 */
+ {id:"stagger",cat:"list",name:"列表错峰",desc:"列表项依次上浮出现，节奏感强",kw:"list 列表 错峰 stagger 依次",trigger:"加类名触发",pv:'<div class="pv fx-stagger"><div class="ui-list"><div class="li"><span class="avatar"></span>设计评审<small>09:30</small></div><div class="li"><span class="avatar"></span>版本发布<small>11:00</small></div><div class="li"><span class="avatar"></span>周会同步<small>14:00</small></div></div></div>',
+  css:function(d,e,dl){return "/* 列表错峰：JS 给列表加 .show 类触发，逐项延迟 */\n.list > * {\n  opacity: 0;\n  transform: translateY(12px);\n  transition: opacity "+d+" "+e+", transform "+d+" "+e+";\n}\n.list.show > * { opacity: 1; transform: none; }\n.list.show > *:nth-child(1) { transition-delay: "+dl+"; }\n.list.show > *:nth-child(2) { transition-delay: calc("+dl+" + .09s); }\n.list.show > *:nth-child(3) { transition-delay: calc("+dl+" + .18s); }\n/* 更多项按 .09s 递增，或用 JS 设置 --i 后 calc(var(--i)*.09s) */";}},
+ {id:"skeleton",cat:"list",name:"骨架屏",desc:"加载占位条光泽扫过，等待不焦虑",kw:"skeleton 骨架屏 加载 占位 shimmer",trigger:"自动循环",pv:'<div class="pv fx-skel"><div class="ui-skel"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></div>',
+  css:function(d,e,dl){return "/* 骨架屏：加载占位，时长建议 1.2s 以上，缓动用 linear */\n.skeleton {\n  background: linear-gradient(90deg,\n    #e3e3de 25%, #f4f4f0 50%, #e3e3de 75%);\n  background-size: 200% 100%;\n  animation: shimmer "+d+" linear "+dl+" infinite;\n}\n@keyframes shimmer {\n  from { background-position: 180% 0; }\n  to   { background-position: -20% 0; }\n}";}},
+ {id:"number",cat:"list",name:"数字登场",desc:"大数字上浮放大出现，适合数据看板",kw:"number 数字 数据 统计 登场",trigger:"加类名触发",pv:'<div class="pv fx-num"><div class="ui-num"><div class="big">12,480</div><div class="cap">本月活跃用户</div></div></div>',
+  css:function(d,e,dl){return "/* 数字登场：JS 给数字加 .show 类触发；\n   如需从 0 滚动计数，用 JS requestAnimationFrame 改文本 */\n.stat-num {\n  opacity: 0;\n  transform: translateY(14px) scale(.94);\n  transition: opacity "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.stat-num.show { opacity: 1; transform: none; }";}},
+ {id:"progress",cat:"list",name:"进度条",desc:"进度填充平滑增长，适合任务与上传",kw:"progress 进度条 上传 任务",trigger:"加类名触发",pv:'<div class="pv fx-progress"><div class="ui-progress"><div class="lab"><span>上传中</span><span>78%</span></div><div class="track"><div class="fill"></div></div></div></div>',
+  css:function(d,e,dl){return "/* 进度条：JS 设置 .fill 的 width 为目标百分比 */\n.progress .track {\n  height: 8px;\n  background: #e3e3de; overflow: hidden;\n}\n.progress .fill {\n  height: 100%; width: 0;\n  background: #002fa7;\n  transition: width "+d+" "+e+" "+dl+";\n}\n/* 示例：fill.style.width = '78%' */";}},
+ {id:"typewriter",cat:"list",name:"打字机",desc:"文字逐字打出 + 光标闪烁，适合终端与 AI 回复",kw:"typewriter 打字机 终端 光标 typing",trigger:"加类名触发",pv:'<div class="pv fx-type"><div class="ui-type">$ <span class="line">npm run build</span><span class="caret"></span></div></div>',
+  css:function(d,e,dl){return "/* 打字机：JS 给 .line 加 .show，steps 数 ≈ 字符数 */\n.type .line {\n  display: inline-block; max-width: 0;\n  overflow: hidden; white-space: nowrap;\n  vertical-align: bottom;\n  transition: max-width "+d+" steps(18) "+dl+";\n}\n.type .line.show { max-width: 12em; /* 按文本长度调整 */ }\n.type .caret {\n  display: inline-block; width: 8px; height: 1em;\n  background: currentColor; vertical-align: -2px;\n  animation: blink 1s steps(1) infinite;\n}\n@keyframes blink { 50% { opacity: 0; } }";}},
+ /* 反馈 */
+ {id:"like",cat:"feedback",name:"点赞心跳",desc:"点赞时爱心变色并弹跳放大",kw:"like 点赞 爱心 心跳 收藏",trigger:"加类名触发",pv:'<div class="pv fx-like"><div class="ui-like"><div class="heart">♥</div><span>1,284 人喜欢</span></div></div>',
+  css:function(d,e,dl){return "/* 点赞心跳：JS 点击时给按钮加 .liked 类，建议配弹性缓动 */\n.like-btn .heart {\n  color: #c9c9c4;\n  transition: color "+d+" "+e+" "+dl+",\n              transform "+d+" "+e+" "+dl+";\n}\n.like-btn.liked .heart {\n  color: #d92d20;\n  transform: scale(1.28);\n}";}},
+ {id:"switch",cat:"feedback",name:"开关切换",desc:"开关滑块平滑移动，状态色同步变化",kw:"switch 开关 toggle 切换 设置",trigger:"加类名触发",pv:'<div class="pv fx-switch"><div class="ui-switchrow"><span>消息通知</span><span class="ui-switch"></span></div></div>',
+  css:function(d,e,dl){return "/* 开关切换：JS 给开关加 .on 类（或用 checkbox:checked） */\n.switch {\n  width: 52px; height: 30px; border-radius: 999px;\n  background: #d5d5d0; position: relative;\n  transition: background "+d+" "+e+" "+dl+";\n}\n.switch::after {\n  content: \"\"; position: absolute; top: 3px; left: 3px;\n  width: 24px; height: 24px; border-radius: 50%;\n  background: #fff;\n  transition: transform "+d+" "+e+" "+dl+";\n}\n.switch.on { background: #002fa7; }\n.switch.on::after { transform: translateX(22px); }";}},
+ {id:"check",cat:"feedback",name:"勾选完成",desc:"勾选框打勾弹出，文字划线变灰",kw:"check 勾选 完成 todo 待办",trigger:"加类名触发",pv:'<div class="pv fx-check"><div class="ui-check"><span class="box"></span><span class="txt">完成季度报告</span></div></div>',
+  css:function(d,e,dl){return "/* 勾选完成：JS 给行加 .done 类，建议配弹性缓动 */\n.todo .box {\n  width: 26px; height: 26px; border-radius: 8px;\n  border: 2px solid #a8a8a2; position: relative;\n  transition: background "+d+" "+e+" "+dl+",\n              border-color "+d+" "+e+" "+dl+";\n}\n.todo .box::after {\n  content: \"\"; position: absolute; left: 8px; top: 4px;\n  width: 7px; height: 13px;\n  border: solid #fff; border-width: 0 3px 3px 0;\n  transform: rotate(45deg) scale(0);\n  transition: transform "+d+" "+e+" "+dl+";\n}\n.todo.done .box { background: #002fa7; border-color: #002fa7; }\n.todo.done .box::after { transform: rotate(45deg) scale(1); }\n.todo.done .txt { color: #8a8a8a; text-decoration: line-through; }";}},
+ {id:"shake",cat:"feedback",name:"抖动提示",desc:"输入错误时左右抖动，明确但不刺眼",kw:"shake 抖动 错误 提示 输入 校验",trigger:"加类名触发",pv:'<div class="pv fx-shake"><div class="ui-input">邮箱格式不正确</div></div>',
+  css:function(d,e,dl){return "/* 抖动提示：校验失败时 JS 加 .shake 类，动画结束移除 */\n.input.shake { animation: shake "+d+" "+e+" "+dl+"; }\n@keyframes shake {\n  0%, 100% { transform: none; }\n  20% { transform: translateX(-7px); }\n  40% { transform: translateX(6px); }\n  60% { transform: translateX(-4px); }\n  80% { transform: translateX(3px); }\n}"}}
+);
+</script>
+<script>
+var cur = EFFECTS[0], activeCat = "all", query = "";
+var gallery = document.getElementById("gallery");
+var chipsEl = document.getElementById("chips");
+
+function fmt(v){ var s=(Math.round(v*100)/100).toString(); if(s.indexOf(".")>-1) s=s.replace(/0$/,"").replace(/\.$/,""); return s+"s"; }
+function easing(){
+  var v=document.getElementById("ease").value;
+  if(v!=="custom") return v;
+  var n=["b1","b2","b3","b4"].map(function(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;});
+  return "cubic-bezier("+n.join(", ")+")";
+}
+function params(){
+  return {d:fmt(parseFloat(document.getElementById("dur").value)),
+          e:easing(),
+          dl:fmt(parseFloat(document.getElementById("delay").value))};
+}
+function play(fx){
+  if(!fx.el) return;
+  var st=fx.el.querySelector(".stage");
+  st.classList.remove("play"); void st.offsetWidth; st.classList.add("play");
+}
+function render(){
+  var p=params();
+  document.getElementById("durVal").textContent=p.d;
+  document.getElementById("delayVal").textContent=p.dl;
+  document.getElementById("bezier").style.display=
+    document.getElementById("ease").value==="custom"?"grid":"none";
+  document.getElementById("code").textContent=cur.css(p.d,p.e,p.dl);
+  EFFECTS.forEach(function(fx){
+    if(!fx.el) return;
+    var st=fx.el.querySelector(".stage");
+    var d=p.d;
+    if(fx.id==="skeleton" && parseFloat(d)<0.8) d="1.4s";
+    if(fx.id==="typewriter" && parseFloat(d)<0.8) d="1.6s";
+    st.style.setProperty("--d",d);
+    st.style.setProperty("--e",p.e);
+    st.style.setProperty("--dl",p.dl);
+  });
+}
+function select(fx, scroll){
+  cur=fx;
+  EFFECTS.forEach(function(x){ if(x.el) x.el.classList.toggle("on",x===fx); });
+  document.getElementById("panelTitle").textContent=fx.name;
+  document.getElementById("panelDesc").textContent=fx.desc;
+  document.getElementById("trigger").textContent=fx.trigger;
+  render(); play(fx);
+  if(scroll && window.innerWidth<=1020){
+    document.querySelector(".panel").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+}
+function visible(fx){
+  if(activeCat!=="all" && fx.cat!==activeCat) return false;
+  if(!query) return true;
+  var hay=(fx.name+" "+fx.desc+" "+fx.kw).toLowerCase();
+  return query.toLowerCase().split(/\s+/).every(function(w){return hay.indexOf(w)>-1;});
+}
+function buildGallery(){
+  gallery.innerHTML="";
+  var shown=0;
+  CATS.forEach(function(cat,ci){
+    var items=EFFECTS.filter(function(fx){return fx.cat===cat.id && visible(fx);});
+    if(!items.length) return;
+    var head=document.createElement("div");
+    head.className="cat-head";
+    head.innerHTML="<h2><span style=\"font-family:var(--mono);color:var(--accent);font-size:14px;letter-spacing:.1em\">0"+(ci+1)+" /</span> "+cat.name+"</h2><span>"+cat.hint+" · "+items.length+" 种</span>";
+    gallery.appendChild(head);
+    var grid=document.createElement("div"); grid.className="grid";
+    items.forEach(function(fx){
+      shown++;
+      var b=document.createElement("button");
+      b.className="fx"+(fx===cur?" on":""); b.type="button";
+      b.setAttribute("aria-label","选择效果："+fx.name);
+      b.innerHTML='<div class="meta"><h3>'+fx.name+'<span class="tag">已选</span></h3><p>'+fx.desc+'</p></div><div class="stage">'+fx.pv+"</div>";
+      b.onclick=function(){ select(fx,true); };
+      b.onmouseenter=function(){ play(fx); };
+      grid.appendChild(b);
+      fx.el=b;
+    });
+    gallery.appendChild(grid);
+  });
+  if(!shown){
+    var empty=document.createElement("div");
+    empty.className="empty";
+    empty.textContent="没有匹配的效果，换个关键词试试（如：弹窗、悬停、加载）。";
+    gallery.appendChild(empty);
+  }
+  document.getElementById("count").textContent="显示 "+shown+" / "+EFFECTS.length+" 种";
+  render();
+}
+function buildChips(){
+  chipsEl.innerHTML="";
+  var all=[{id:"all",name:"全部"}].concat(CATS);
+  all.forEach(function(cat){
+    var c=document.createElement("button");
+    c.className="chip"+(activeCat===cat.id?" on":"");
+    c.type="button"; c.textContent=cat.name;
+    c.onclick=function(){ activeCat=cat.id; buildChips(); buildGallery(); };
+    chipsEl.appendChild(c);
+  });
+}
+document.getElementById("q").addEventListener("input",function(){
+  query=this.value.trim(); buildGallery();
+});
+["dur","delay","ease","b1","b2","b3","b4"].forEach(function(id){
+  document.getElementById(id).addEventListener("input",render);
+  document.getElementById(id).addEventListener("change",render);
+});
+document.getElementById("replay").onclick=function(){ play(cur); };
+document.getElementById("copy").onclick=function(){
+  var btn=this, text=document.getElementById("code").textContent;
+  function done(){
+    btn.textContent="✓ 已复制，贴进你的 CSS 即可";
+    btn.classList.add("done");
+    setTimeout(function(){btn.textContent="复制 CSS 代码";btn.classList.remove("done");},2000);
+  }
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand("copy");done();}
+    catch(e){btn.textContent="复制失败，请手动选中代码复制";}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,fallback);
+  } else fallback();
+};
+buildChips();
+buildGallery();
+select(cur,false);
+/* 入场类效果进视口时自动播一次，画廊更生动 */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var fx=EFFECTS.filter(function(x){return x.el===en.target;})[0];
+        if(fx) play(fx);
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:.35});
+  EFFECTS.forEach(function(fx){ if(fx.el) io.observe(fx.el); });
+}
+</script>
+</body>
+</html>

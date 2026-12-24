@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文事实核查工具免费吗？要绑卡吗？演示版能查真假吗｜核查</title>
+<meta name="description" content="中文事实核查工具内测中：演示版免费、不绑卡、不注册，粘贴稿件自动抽取数字、日期、百分比、引用生成待核查清单，纯前端运行文本不上传；演示版只抽取不断言真伪，完整版含原文检索判定，定价假设免费/¥29/¥99 每月，内测不收费。核查人：核查员老E，核查日期 2026-12-23。">
+<link rel="canonical" href="https://aitvanhf.cv/factcheck">
+<link rel="alternate" hreflang="zh-CN" href="https://aitvanhf.cv/factcheck">
+<link rel="alternate" hreflang="en" href="https://aitvanhf.cv/en/factcheck">
+<link rel="alternate" hreflang="x-default" href="https://aitvanhf.cv/factcheck">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aitvanhf · 工具核查 + 羊毛雷达">
+<meta property="og:title" content="中文事实核查工具免费吗？要绑卡吗？演示版能查真假吗｜核查">
+<meta property="og:description" content="演示版免费不绑卡，抽取稿件里的数字、日期、引用生成待核查清单，文本不上传；只抽取不断言真伪，完整版内测中。">
+<meta property="og:url" content="https://aitvanhf.cv/factcheck">
+<meta property="og:image" content="https://aitvanhf.cv/og.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="中文事实核查工具免费吗？要绑卡吗？演示版能查真假吗｜核查">
+<meta name="twitter:description" content="演示版免费不绑卡，抽取稿件里的数字、日期、引用生成待核查清单，文本不上传；只抽取不断言真伪，完整版内测中。">
+<meta name="twitter:image" content="https://aitvanhf.cv/og.svg">
+<link rel="alternate" type="application/rss+xml" title="aitvanhf · 工具核查 + 羊毛雷达" href="https://aitvanhf.cv/rss.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"中文事实核查工具","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://aitvanhf.cv/factcheck","description":"粘贴中文稿件，自动抽取数字、日期、百分比、引用式表述，生成待核查清单。演示版纯前端运行，文本不上传；完整版含原文检索判定，内测中。","inLanguage":"zh-CN","author":{"@type":"Person","name":"核查员老E"},"dateModified":"2026-12-23","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"内测期免费，演示版不收费不绑卡；定价假设免费/¥29/¥99 每月"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"演示版会上传我的稿件吗？","acceptedAnswer":{"@type":"Answer","text":"不会。演示版纯前端运行，文本只在你的浏览器里处理，不上传服务器、不收集。"}},{"@type":"Question","name":"这个工具能直接判定内容真假吗？","acceptedAnswer":{"@type":"Answer","text":"演示版只做断言抽取与风险提示，不断言真伪。完整版计划检索原文来源，逐条给出有支持、对不上、查不到的判定，目前内测中。"}},{"@type":"Question","name":"收费吗？","acceptedAnswer":{"@type":"Answer","text":"内测期全部免费、不绑卡。定价假设为免费版、个人版 ¥29/月、团队版 ¥99/月，正式收费前会提前通知。"}},{"@type":"Question","name":"适合谁用？","acceptedAnswer":{"@type":"Answer","text":"自媒体、MCN、AI 内容团队和编辑审核人员——发布前需要逐条核对数字、日期、价格与引用出处的人。"}},{"@type":"Question","name":"要绑卡或注册吗？国内能用吗？","acceptedAnswer":{"@type":"Answer","text":"演示版不用注册、不绑卡，打开网页就能用，纯前端运行。完整版的注册与付费方式未定，内测申请走邮件 hi@aitvanhf.cv。"}},{"@type":"Question","name":"抽取准确率怎么样？","acceptedAnswer":{"@type":"Answer","text":"演示版基于规则抽取百分比、金额、日期、引用式表述、绝对化表述等类型，未做准确率基准测试，可能漏抽隐含事实，也可能误报；它生成的是待核查清单，不能替代人工判断。"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://aitvanhf.cv/"},{"@type":"ListItem","position":2,"name":"事实核查工具（内测）","item":"https://aitvanhf.cv/factcheck"}]}]}</script>
+<link rel="stylesheet" href="/style.css">
+<style>
+/* factcheck 页专属（基于共享变量） */
+.wrap{max-width:920px}
+.step .n{display:inline-flex;width:28px;height:28px;border:1px solid var(--line-dark);background:var(--ink);color:#fff;font-family:var(--mono);font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+textarea{width:100%;min-height:170px;background:#fff;border:1px solid var(--line-dark);border-radius:0;color:var(--ink);padding:14px 16px;font-size:15.5px;line-height:1.7;resize:vertical;font:inherit}
+textarea:focus{outline:none;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+button.run{background:var(--accent);color:#fff;font-weight:600;border:1px solid var(--accent);border-radius:0;padding:12px 28px;font-size:16px;cursor:pointer;margin-top:12px;font:inherit}
+button.run:hover{background:var(--accent-dark)}
+.note{color:var(--dim);font-size:13.5px;margin-top:10px}
+.report{background:#fff;border:1px solid var(--line);border-top:4px solid var(--line-dark);border-radius:0;padding:20px 22px;margin-top:18px;display:none}
+.report h3{margin:0 0 4px}
+.score{font-size:15px;color:var(--muted);margin-bottom:12px}
+.score b{color:var(--accent);font-family:var(--mono);font-size:20px}
+.claim{border-top:1px solid var(--line);padding:12px 0}
+.claim .txt{font-size:15px}
+.claim .why{color:var(--muted);font-size:13.5px;margin-top:4px}
+.price .amt{font-family:var(--mono);font-size:30px;font-weight:700;margin:6px 0;letter-spacing:-.02em}
+.price .amt small{font-size:14px;color:var(--dim);font-weight:400}
+.price ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.price.hot{box-shadow:inset 0 0 0 2px var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="/">AITVANHF<i>.</i>CV</a>
+<nav>
+<a href="/">首页</a>
+<a href="/factcheck">事实核查工具</a>
+<a href="/css-transitions">CSS 过渡生成器</a>
+<a href="/about">关于</a>
+<a href="/rss.xml">RSS</a>
+<a href="/en/factcheck">EN</a>
+</nav>
+</div>
+<p class="crumb"><a href="/">aitvanhf.cv</a> / 事实核查工具（内测）</p>
+<header>
+<span class="badge">内测中 · 先测需求，不收费不绑卡</span>
+<h1>AI 写稿最怕编数字。<br>发布前，先把<span class="hl">每条事实</span>查一遍。</h1>
+<p class="sub">粘贴中文稿件，自动抽取里面的数字、日期、百分比和引用式表述，逐条生成待核查清单——哪些有原文支持、哪些对不上、哪些根本查不到来源，发布前心里有数。</p>
+<p class="note">核查人：核查员老E · 核查日期 2026-12-23 · 本页是需求验证落地页：演示版只做断言抽取、不判断真伪，完整版内测中。</p>
+<a class="cta" href="#demo">免费试演示</a>
+<a class="cta ghost" href="#beta">申请内测</a>
+</header>
+
+<h2>你是不是也遇到过</h2>
+<div class="grid">
+<div class="card"><h3>🤖 AI 稿件数字张口就来</h3><p>「市场规模增长 37%」「用户超 2 亿」——写得很顺，问它出处，它编一个不存在的报告名。</p></div>
+<div class="card"><h3>🔗 引用对不上原文</h3><p>法规条文、官方公告、价格政策，差一个字意思全变；逐条回原文核对，一篇稿子耗掉一小时。</p></div>
+<div class="card"><h3>⚠️ 平台审核越来越严</h3><p>头条、小红书都在治理 AI 低质与虚假信息，数据错误轻则限流下架，重则账号处罚。</p></div>
+</div>
+
+<h2>三步用法</h2>
+<div class="grid">
+<div class="card step"><span class="n">1</span><h3>粘贴稿件</h3><p>把待发布的中文稿子贴进来，演示版在你浏览器里运行，文本不上传。</p></div>
+<div class="card step"><span class="n">2</span><h3>抽取断言</h3><p>自动标出所有可核查的事实断言：数字、日期、金额、百分比、引用、绝对化表述。</p></div>
+<div class="card step"><span class="n">3</span><h3>逐条判定</h3><p>完整版会检索原文来源，逐条给出「有支持 / 对不上 / 查不到」和修改建议。</p></div>
+</div>
+
+<h2 id="demo">免费演示：断言抽取</h2>
+<p class="sub" style="font-size:15px">下面这段是示例稿（数字为虚构示例）。换成你自己的稿子试试——演示版只做断言抽取与风险提示，完整版含原文检索判定。</p>
+<textarea id="input">据最新报告显示，2026年中国AI内容市场规模达到850亿元，同比增长37%。某平台官方称，其AI生成内容占比已超过60%，用户月活突破2.3亿。专家表示，这是全球增长最快的市场，预计2027年将再翻一倍。业内人士透露，头部MCN机构的核查成本下降了45%，保证每篇稿件零错误。</textarea>
+<button class="run" id="run">抽取待核查断言</button>
+<p class="note">演示版纯前端运行：文本只在你的浏览器里处理，不上传服务器、不收集、不收费。</p>
+<div class="report" id="report"></div>
+
+<h2>示例核查报告（完整版长这样）</h2>
+<div class="card">
+<p style="margin:0 0 10px"><b>稿件：《免费域名我实测了》</b> · 抽取断言 6 条 · 有支持 4 · 对不上 1 · 查不到 1</p>
+<p style="margin:0;color:var(--muted);font-size:14.5px">
+✅「优惠码立减 $10」— 官网结算页原文支持<br>
+✅「续费 $10/年」— 注册商价格页支持<br>
+⚠️「.cv 不能 ICP 备案」— 工信部批复后缀名单中确无 .cv，表述成立，建议附名单链接<br>
+❌「全球最便宜的域名」— 绝对化表述，无来源支持，建议删除或改为可验证说法</p>
+</div>
+
+<h2>结论</h2>
+<div class="card">
+<p style="margin:0 0 10px">演示版现在就能免费使用：不用注册、不绑卡，粘贴中文稿件即可抽取数字、日期、百分比、金额、引用式表述和绝对化表述，生成带风险等级的待核查清单，文本只在浏览器里处理、不上传。</p>
+<p style="margin:0 0 10px">但要把话说清：<b>演示版只抽取断言、不判断真伪</b>。逐条检索原文、给出「有支持 / 对不上 / 查不到」判定的是完整版，目前内测中，尚未公开发布。定价（免费 / ¥29 / ¥99 每月）是需求验证阶段的假设，内测期不收费。</p>
+<p class="note" style="margin:0">核查人：核查员老E · 核查日期 2026-12-23</p>
+</div>
+
+<h2>实测情况</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 演示版为纯前端规则抽取，已在本页上线可直接试：覆盖百分比、金额/规模、日期、引用式表述、绝对化表述、绝对承诺、数量共 7 类断言，输出高/中风险标记与上下文。</p>
+<p style="margin:0 0 10px">· 文本不上传：抽取逻辑全部在浏览器本地运行，页面无后端接口收集稿件。</p>
+<p style="margin:0 0 10px">· 上面的示例稿数字为虚构示例，示例核查报告是完整版形态示意，不是真实判定结果。</p>
+<p style="margin:0">· 本页暂无实测截图，以上为文字实测记录；抽取准确率未做基准测试，见未核实项。</p>
+</div>
+
+<h2>额度 / 限制明细</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 演示版：免费、不限次（本页内使用），不注册、不绑卡；只做断言抽取与风险提示。</p>
+<p style="margin:0 0 10px">· 完整版定价假设：免费版每月 20 次、个人版 ¥29/月 200 次、团队版 ¥99/月 1000 次——均为假设，内测期全部免费，正式收费前提前通知。</p>
+<p style="margin:0">· 演示版基于规则匹配：隐含事实、逻辑断言、没有数字的错误说法可能漏抽；正常表述也可能被误报为高风险。清单是核查起点，不能替代人工判断。</p>
+</div>
+
+<h2>同类对比</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 和纯人工核查比：人工逐条回原文最可靠，但一篇稿子耗一小时；本工具先把可核查断言全部挑出来，人工只需核对清单。</p>
+<p style="margin:0 0 10px">· 和直接问 AI「这篇有没有错」比：AI 可能漏报、也可能编造出处；本工具演示版不生成结论，只列清单，出处判定留给完整版的原文检索和人工确认。</p>
+<p style="margin:0">· 和通用查重/敏感词工具比：那类工具查的是重复与违规词，本工具查的是事实断言与来源，两者解决的问题不同。</p>
+</div>
+
+<h2>未核实项</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 完整版原文检索判定的准确率与覆盖范围：内测中，未发布、未实测。</p>
+<p style="margin:0 0 10px">· 演示版抽取的准确率/漏抽率：未做基准测试。</p>
+<p style="margin:0 0 10px">· 定价假设（免费/¥29/¥99）是否成立：需求验证中，未收费验证。</p>
+<p style="margin:0">· 完整版的注册、付费与国内访问方式：未定，内测申请目前走邮件 hi@aitvanhf.cv。</p>
+</div>
+
+<h2>定价假设（内测期不收费）</h2>
+<div class="grid">
+<div class="card price"><h3>免费版</h3><div class="amt">¥0</div><ul><li>每月 20 次核查</li><li>断言抽取 + 风险清单</li><li>单篇 3000 字内</li></ul></div>
+<div class="card price hot"><h3>个人版</h3><div class="amt">¥29<small>/月（假设）</small></div><ul><li>每月 200 次核查</li><li>原文检索逐条判定</li><li>来源链接与修改建议</li></ul></div>
+<div class="card price"><h3>团队版</h3><div class="amt">¥99<small>/月（假设）</small></div><ul><li>每月 1000 次核查</li><li>多人协作与审核记录</li><li>API 接入</li></ul></div>
+</div>
+<p class="note">以上为需求验证阶段的定价假设，内测期间全部免费、不绑卡；正式收费前会提前通知，内测用户享锁定价。</p>
+
+<h2>常见问题</h2>
+<div class="card">
+<p style="margin:0 0 10px"><b>演示版会上传我的稿件吗？</b><br>不会。演示版纯前端运行，文本只在你的浏览器里处理，不上传服务器、不收集。</p>
+<p style="margin:0 0 10px"><b>这个工具能直接判定内容真假吗？</b><br>演示版只做断言抽取与风险提示，不断言真伪。完整版计划检索原文来源，逐条给出「有支持 / 对不上 / 查不到」的判定，目前内测中。</p>
+<p style="margin:0 0 10px"><b>收费吗？</b><br>内测期全部免费、不绑卡。定价假设为免费版、个人版 ¥29/月、团队版 ¥99/月，正式收费前会提前通知。</p>
+<p style="margin:0 0 10px"><b>适合谁用？</b><br>自媒体、MCN、AI 内容团队和编辑审核人员——发布前需要逐条核对数字、日期、价格与引用出处的人。</p>
+<p style="margin:0 0 10px"><b>要绑卡或注册吗？国内能用吗？</b><br>演示版不用注册、不绑卡，打开网页就能用，纯前端运行。完整版的注册与付费方式未定，内测申请走邮件 hi@aitvanhf.cv。</p>
+<p style="margin:0"><b>抽取准确率怎么样？</b><br>演示版基于规则抽取，未做准确率基准测试，可能漏抽隐含事实，也可能误报。它生成的是待核查清单，不能替代人工判断。</p>
+</div>
+
+<h2>本站核查案例</h2>
+<p class="sub" style="font-size:15px">工具的核查口径和本站文章一致：逐条对来源、未核实明确标注。可以先看两篇实际核查：<a href="/tools/bentopdf">BentoPDF 免费吗？要绑卡吗？国内能用吗</a>、<a href="/deals/ola-cv-free-domain">ola.cv 免费域名怎么领？要绑卡吗？</a>，或回<a href="/">首页看全部工具核查与羊毛福利</a>。</p>
+
+<h2>更新日志</h2>
+<div class="card">
+<p style="margin:0 0 10px">· 2026-12-21：验证落地页上线——价值主张、前端断言抽取演示、定价假设与邮件内测申请。</p>
+<p style="margin:0">· 2026-12-23：扩为实测长文，补结论、实测情况、额度/限制、同类对比、未核实项与 FAQ，署名核查员老E；演示与内测申请入口保留不变。</p>
+</div>
+
+<h2 id="beta">申请内测</h2>
+<div class="card">
+<p style="margin:0 0 12px">完整版（原文检索判定）正在内测。留下你的使用场景——自媒体、MCN、AI 内容团队、编辑审核——我们按场景分批开放。</p>
+<a class="cta" href="mailto:hi@aitvanhf.cv?subject=事实核查工具内测申请&body=我的使用场景：%0A每月大概核查多少篇稿子：%0A现在怎么核查：">邮件申请内测</a>
+<p class="note">只收集你邮件里主动写的内容，不收集敏感信息。也可以先收藏本页，开放后这里会更新。</p>
+</div>
+
+<footer>
+<p>本页为需求验证演示：演示版只做前端断言抽取，不代表完整版判定能力；示例稿数字为虚构。内容由 AI 参与整理。</p>
+<p>© 2026 aitvanhf.cv · <a href="/">工具核查 + 羊毛雷达</a> · <a href="/about">关于本站</a> · <a href="/privacy">隐私政策</a> · <a href="/en/factcheck">EN</a></p>
+</footer>
+</div>
+<script>
+const RULES=[
+ {re:/\d+(?:\.\d+)?\s*%/g,type:"百分比",risk:"hi",why:"百分比必须能指出来源与统计口径，AI 稿件最常编造这一类。"},
+ {re:/(?:¥|￥|\$|美元|人民币)?\s*\d+(?:\.\d+)?\s*(?:亿元|万元|亿|万|元|美元|倍)/g,type:"金额/规模",risk:"hi",why:"金额与规模数字需回原文核对，注意单位与年份是否被偷换。"},
+ {re:/20\d{2}\s*年(?:\d{1,2}\s*月)?(?:\d{1,2}\s*日)?/g,type:"日期",risk:"mid",why:"日期类断言核对原文发布时间，警惕旧数据当新闻。"},
+ {re:/(?:据[^，。；]{2,20}(?:报告|统计|数据|显示|称)|官方称|专家表示|业内人士(?:透露|称)|研究(?:表明|显示)|数据显示)/g,type:"引用式表述",risk:"hi",why:"引用必须能找到具体出处；「专家/业内人士」无具名来源时风险最高。"},
+ {re:/(?:全球|全国|行业)?(?:最[大高快多少强]|第一|唯一|首个|领先)/g,type:"绝对化表述",risk:"hi",why:"最高级与唯一性表述需要权威排名支持，否则平台审核与广告法都有风险。"},
+ {re:/(?:保证|百分之百|100%|零错误|绝不|永远)/g,type:"绝对承诺",risk:"hi",why:"绝对承诺几乎无法证实，建议改为可验证的限定表述。"},
+ {re:/\d+(?:\.\d+)?\s*(?:亿|万)?\s*(?:用户|人|家|篇|条|个)/g,type:"数量",risk:"mid",why:"数量断言核对统计范围与时间点，注意「累计」与「月活」混淆。"}
+];
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+document.getElementById("run").onclick=()=>{
+ const text=document.getElementById("input").value.trim();
+ const box=document.getElementById("report");
+ if(!text){box.style.display="block";box.innerHTML="<h3>先粘贴一段稿件</h3>";return;}
+ const found=[];const seen=new Set();
+ for(const r of RULES){
+  for(const m of text.matchAll(r.re)){
+   const key=m[0].trim();if(seen.has(key))continue;seen.add(key);
+   const i=m.index;const ctx=text.slice(Math.max(0,i-18),Math.min(text.length,i+key.length+18));
+   found.push({key,type:r.type,risk:r.risk,why:r.why,ctx});
+  }
+ }
+ const hi=found.filter(f=>f.risk==="hi").length;
+ const riskLabel={hi:"高风险",mid:"中风险",lo:"低风险"};
+ box.style.display="block";
+ box.innerHTML=`<h3>待核查清单</h3><div class="score">共抽取 <b>${found.length}</b> 条可核查断言，其中高风险 <b>${hi}</b> 条。演示版只抽取不断言真伪，完整版逐条检索原文判定。</div>`+
+  (found.length?found.map(f=>`<div class="claim"><span class="tag ${f.risk}">${riskLabel[f.risk]}</span><span class="tag">${f.type}</span><span class="txt">「${esc(f.key)}」</span><div class="why">上下文：…${esc(f.ctx)}…<br>${f.why}</div></div>`).join("")
+  :`<p>没有抽取到明显的数字、日期或引用式断言。完整版还会检查隐含事实与逻辑断言。</p>`);
+ box.scrollIntoView({behavior:"smooth",block:"start"});
+};
+</script>
+</body>
+</html>

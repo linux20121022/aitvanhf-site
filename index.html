@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aitvanhf · 工具核查 + 羊毛雷达</title>
+<meta name="description" content="逐个核查国外免费工具的免费范围、中文支持与国内可用性，并汇总每日免费资源与限时福利。没核实到的，明确标出来。">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--muted:#9aa3b2;--accent:#ffb454;--green:#3ddc97;--red:#ff7a7a;--blue:#6ab8ff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}
+header{padding:36px 0 10px}h1{font-size:32px;margin:0 0 8px}h1 .dot{color:var(--accent)}
+.sub{color:var(--muted);margin:0 0 6px}.rule{color:var(--muted);font-size:14px;border-left:3px solid var(--accent);padding-left:12px;margin:18px 0}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+nav button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer;font-size:15px}
+nav button.on{background:var(--accent);color:#1a1206;border-color:var(--accent);font-weight:600}
+input[type=search]{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:12px 16px;font-size:16px;margin-bottom:20px}
+h2{font-size:21px;margin:34px 0 14px}h2 small{color:var(--muted);font-size:13px;font-weight:400;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0 0 10px;color:#cfd5df;font-size:14.5px}
+.tag{display:inline-block;font-size:12px;border-radius:999px;padding:2px 10px;margin:0 6px 8px 0;border:1px solid var(--line);color:var(--muted)}
+.tag.free{color:var(--green);border-color:#1f4d3a}.tag.warn{color:var(--accent);border-color:#5a431c}.tag.deal{color:var(--blue);border-color:#24486b}
+.meta{font-size:13px;color:var(--muted)}.meta b{color:#cfd5df;font-weight:500}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>aitvanhf<span class="dot">.</span>cv</h1>
+<p class="sub">工具核查 + 羊毛雷达 —— 一个普通人用 AI 核查信息差。</p>
+<p class="rule">本站规矩：每个工具逐个核查免费范围、要不要绑卡、中文支持和国内可用性；没核实到的明确标注，绝不把「官方声称」写成「实测」。价格与政策以核查日期为准，装之前先小范围试。</p>
+</header>
+<nav>
+<button class="on" data-f="all">全部</button>
+<button data-f="tool">工具核查</button>
+<button data-f="deal">羊毛福利</button>
+</nav>
+<input type="search" id="q" placeholder="搜索工具或福利，比如：PDF、会议、免费域名…">
+
+<h2>工具核查 <small>最近核查 2026-12-20</small></h2>
+<div class="grid" id="tools"></div>
+
+<h2>羊毛福利 <small>每日巡逻更新 · 领取条件与截止时间逐条标注</small></h2>
+<div class="grid" id="deals"></div>
+
+<footer>
+<p>内容由 AI 参与整理，事实部分逐条对过来源。发现信息过期或有误，欢迎指正。</p>
+<p>© 2026 aitvanhf.cv · 托管于 Cloudflare Pages（免费版）</p>
+</footer>
+</div>
+<script>
+const TOOLS=[
+{name:"BentoPDF",pain:"合同、身份证扫描件不敢往在线 PDF 网站传",desc:"开源 PDF 工具箱，官方称文件在浏览器本地处理、不上传服务器。100 多个工具入口，简体中文界面。",free:"免费 · 无注册 · 无水印",warn:"国内直连未核实；未做代码审计",date:"2026-12-20",url:"https://www.toutiao.com/item/7721348493475480127/"},
+{name:"LayerPx",pain:"想法太乱，理不成计划",desc:"把一团乱的想法粘贴进去，变成能执行的计划树。Product Hunt 本周 #1。",free:"个人版永久免费 · 不绑卡",warn:"中文界面、国内直连未核实",date:"2026-12-20",url:"https://agentscouthq.com/tools/layerpx.html"},
+{name:"Vocci",pain:"开会没记录，会后全靠回忆",desc:"电脑端录会议，自动转文字、提待办，Mac/Windows 都能用，不用买录音硬件。音频上传云端转写，录音前告知参会者。",free:"免费 300 分钟/月",warn:"中文转写质量未实测",date:"2026-12-20",url:"https://www.producthunt.com/products/vocci"},
+{name:"Immich",pain:"照片没处备份，网盘又贵又限速",desc:"开源自建相册：手机自动备份、人脸/物体搜图、多人共享，有简体中文。成本是你自己的服务器/NAS 和硬盘。",free:"软件免费 · 自建",warn:"需要一台常开的机器；仍要做 3-2-1 备份",date:"2026-12-20",url:"https://repos.best/immich"},
+{name:"Mimik",pain:"教人操作，写教程写到崩溃",desc:"你点一遍流程，它自动生成带截图标注的步骤教程。MIT 开源，数据只存本机。",free:"完全免费 · 不用注册",warn:"中文界面、扩展商店国内下载未核实",date:"2026-12-20",url:"https://mimik.westpoint.io/"},
+{name:"NeoRead",pain:"英文 PDF 读不动",desc:"原文译文对照读，扫描件本地 OCR，批注留在自己电脑里。翻译和问答要接你自己的模型账号。",free:"本地阅读免费 · 中文界面",warn:"仓库暂无开源许可证；付费档未核实",date:"2026-12-20",url:"https://hotrepo.ai/cynicalight/NeoRead"},
+{name:"Gemini API 免费层",pain:"想用 Gemini 模型，又不想先绑卡付费",desc:"Google AI Studio 免费创建 API Key，文本模型可用。默认模型与图片/视频/音乐需付费 Key。",free:"免费层 · 不绑卡",warn:"有速率配额；热门模型高峰可能 503",date:"2026-12-19",url:"https://aistudio.google.com/api-keys"}
+];
+const DEALS=[
+{name:"ola.cv 免费 .cv 域名（首年）",desc:"7 个字母以上的标准名原价 $10/年，优惠码 HAXIN26 抵扣后首年 $0，不绑卡。本站域名即由此领取，实测成功。",cond:"首年免费 · 续费 $10/年 · 记得关自动续费",warn:"优惠码随时可能失效；.cv 不能备案",date:"2026-12-20"},
+{name:"Cloudflare 免费版",desc:"DNS、HTTPS 证书、CDN、Pages 静态建站、Workers、邮箱转发，个人站零服务器成本。本站即托管于此。",cond:"免费 · 不绑卡",warn:"国内访问不算稳定",date:"2026-12-20"},
+{name:"每日福利巡逻（本站栏目）",desc:"每天汇总什么值得买、V2EX、LINUX DO 福利区、Free for Dev、OpenRouter 免费模型、Epic 限免游戏，去重后只推一次。",cond:"需手机验证/装 App 的羊毛一律跳过并标注",warn:"限时活动以官方页面为准",date:"2026-12-20"}
+];
+function card(it,kind){
+  const tags=kind==="tool"
+    ?`<span class="tag free">${it.free}</span><span class="tag warn">⚠ ${it.warn}</span>`
+    :`<span class="tag deal">${it.cond}</span><span class="tag warn">⚠ ${it.warn}</span>`;
+  const link=it.url?`<p><a href="${it.url}" target="_blank" rel="noopener">核查来源 / 官方入口 →</a></p>`:"";
+  const pain=it.pain?`<p class="meta">解决：<b>${it.pain}</b></p>`:"";
+  return `<article class="card" data-kind="${kind}" data-text="${(it.name+it.desc+(it.pain||"")).toLowerCase()}">
+    <h3>${it.name}</h3>${pain}<p>${it.desc}</p>${tags}
+    <p class="meta">核查日期 ${it.date}</p>${link}</article>`;
+}
+document.getElementById("tools").innerHTML=TOOLS.map(t=>card(t,"tool")).join("");
+document.getElementById("deals").innerHTML=DEALS.map(d=>card(d,"deal")).join("");
+let filter="all";
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");filter=b.dataset.f;apply();
+});
+document.getElementById("q").oninput=apply;
+function apply(){
+  const q=document.getElementById("q").value.trim().toLowerCase();
+  document.querySelectorAll(".card").forEach(c=>{
+    const okF=filter==="all"||c.dataset.kind===filter;
+    const okQ=!q||c.dataset.text.includes(q);
+    c.classList.toggle("hidden",!(okF&&okQ));
+  });
+}
+</script>
+</body>
+</html>

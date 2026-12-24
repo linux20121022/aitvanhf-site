@@ -1,0 +1,4 @@
+dist/
+*.bak
+__pycache__/
+.env
